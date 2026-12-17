@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# ghwatch [list [filter]] | run | add owner/repo | check owner/repo#N      (read-only on GitHub)
+set -u
+DIR="$(dirname "$(readlink -f "$0")")"
+export GH_TOKEN="${GH_TOKEN:-$(gh auth token -u sarvadnya2030 2>/dev/null)}"
+NOISE='\| *(Tracking|rfc|\[RFC|\[Feature|\[FEATURE|\[ci\]|Roadmap)|Failed \(|needs information|handled internally'
+CLAIM='i have a (fix|patch)|i can (open|submit|send|work|take)|i.?d (like|be happy|love) to|i.?ll (work|open|submit|take|send)|working on|take this|pick (this|it) up|my (pr|fix|patch)|assigned to me|open a (pr|pull request)'
+
+case "${1:-list}" in
+  run)  exec bash "$DIR/watch_issues.sh" ;;
+  add)  gh api "repos/$2" -q .full_name >>"$DIR/repos.txt" && tail -1 "$DIR/repos.txt" ;;
+  list) # starred first, then bugs, newest first
+    grep '^- ' "$DIR/NEW_ISSUES.md" | grep -viE "$NOISE" | grep -iF -- "${2:-}" |
+      awk -F' \\| ' '{s=($0~/★/)?2:(tolower($0)~/bug/)?1:0; print s"\t"$2"\t"$0}' |
+      sort -t$'\t' -k1,1nr -k2,2r | cut -f3 | head -"${N:-20}" |
+      sed -E 's/^- (★ )?\[([^]]+)\]\([^)]*\) \| ([0-9-]+) \| [0-9]+c \| [^|]*\| /\1\3  \2  /' ;;
+  check)
+    r=${2%#*}; n=${2##*#}; bad=0
+    i=$(gh api "repos/$r/issues/$n") || exit 1
+    jq -r '"\(.title)\nstate: \(.state) | assignees: \([.assignees[].login]|join(",")) | labels: \([.labels[].name]|join(","))"' <<<"$i"
+    jq -e '.state=="open" and (.assignees|length==0)' <<<"$i" >/dev/null || bad=1
+    linked=$(gh api --paginate "repos/$r/issues/$n/timeline" -q '.[]|select(.event=="cross-referenced" and .source.issue.pull_request and .source.issue.state=="open")|.source.issue.html_url') || exit 1
+    found=$(gh search prs --repo "$r" --state open "$n" --json url -q '.[].url') || exit 1
+    prs=$(printf '%s\n%s\n' "$linked" "$found" | grep . | sort -u)
+    [ -n "$prs" ] && { bad=1; echo "OPEN PRs (verify they cover this):"; echo "$prs"; }
+    claims=$( { jq -r '"\(.user.login): \(.body//""|gsub("\\s+";" "))"' <<<"$i"
+                gh api --paginate "repos/$r/issues/$n/comments" -q '.[]|"\(.user.login): \(.body|gsub("\\s+";" "))"'; } | grep -iE "$CLAIM" | cut -c1-200)
+    [ -n "$claims" ] && { bad=1; echo "POSSIBLE CLAIMS:"; echo "$claims"; }
+    for f in CONTRIBUTING.md .github/CONTRIBUTING.md AGENTS.md; do
+      t=$(gh api "repos/$r/contents/$f" -H 'Accept: application/vnd.github.raw' 2>/dev/null) || continue
+      echo "RULES in $f:"; grep -iE 'ai[- ](assist|generat)|agent|claim|assign|before (opening|submitting)|triage|welcome|auto.?close' <<<"$t" | head -8 | cut -c1-200
+    done
+    [ $bad = 0 ] && echo "VERDICT: looks free (read the rules above)" || echo "VERDICT: check the flags above before touching it" ;;
+  *) sed -n 2p "$0"; exit 1 ;;
+esac

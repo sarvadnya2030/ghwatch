@@ -1,0 +1,38 @@
+name: watch
+on:
+  schedule:
+    - cron: '17 * * * *'
+    - cron: '47 5 * * 1'   # weekly: refresh repos_auto.txt
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: watch
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - if: github.event.schedule == '47 5 * * 1'
+        run: bash discover.sh
+      - run: |
+          cp NEW_ISSUES.md /tmp/old.md
+          bash watch_issues.sh
+          # new hits are prepended; '@' is stripped so issue titles cannot ping anyone
+          head -n $(( $(wc -l < NEW_ISSUES.md) - $(wc -l < /tmp/old.md) )) NEW_ISSUES.md | sed 's/@/(at)/g' | head -c 60000 > /tmp/new.md
+          gh api rate_limit -q '"API calls left: \(.resources.core.remaining)"'
+      - name: Post new hits
+        run: |
+          [ -s /tmp/new.md ] || exit 0
+          n=$(gh issue list --state open --search 'New issues in:title' --json number -q '.[0].number')
+          [ -n "$n" ] || n=$(gh issue create --title 'New issues' --body 'New hits are posted below.' | grep -o '[0-9]*$')
+          { echo "@${{ github.repository_owner }}"; cat /tmp/new.md; } | gh issue comment "$n" --body-file -
+      - name: Save state
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add seen.txt NEW_ISSUES.md repos_auto.txt
+          git diff --cached --quiet || { git commit -qm state && git pull -q --rebase && git push -q; }

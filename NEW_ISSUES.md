@@ -1,0 +1,132 @@
+## 2026-12-17 14:05
+- [ggml-org/llama.cpp#34981](https://github.com/ggml-org/llama.cpp/issues/34981) | 2026-12-17 | 0c | bug-unconfirmed | Compile bug: ggml/src/ggml-cuda/internal-ops.cu
+
+## 2026-12-17 11:52
+- [agno-agi/agno#12413](https://github.com/agno-agi/agno/issues/12413) | 2026-12-15 | 1c | bug | [Bug] Gemini retry guidance persists in message history after a failed retry
+- [agno-agi/agno#12421](https://github.com/agno-agi/agno/issues/12421) | 2026-12-15 | 1c | bug | [Bug] Ollama adapter silently drops entire answers containing literal <think> tags even wh
+- [agno-agi/agno#12422](https://github.com/agno-agi/agno/issues/12422) | 2026-12-15 | 1c | bug | [Bug] AwsBedrock incorrectly marks optional tool parameters as required in Converse reques
+- [agno-agi/agno#12424](https://github.com/agno-agi/agno/issues/12424) | 2026-12-15 | 1c | bug | [Bug] ModelsLabTools polls a locally generated UUID instead of the provider's request ID w
+- [agno-agi/agno#12445](https://github.com/agno-agi/agno/issues/12445) | 2026-12-16 | 1c |  | [Bug] Default resolve_in_context=True allows end-user messages to exfiltrate hidden sessio
+- [agno-agi/agno#12463](https://github.com/agno-agi/agno/issues/12463) | 2026-12-17 | 0c |  | [Bug] In-memory event stream retains generations after completed runs expire
+- [agno-agi/agno#12464](https://github.com/agno-agi/agno/issues/12464) | 2026-12-17 | 1c |  | [Bug] MongoDB schedule release overwrites a cadence edit made during a run
+- [All-Hands-AI/OpenHands#20792](https://github.com/All-Hands-AI/OpenHands/issues/20792) | 2026-12-16 | 0c |  | Tracking: private-repo provider support across marketplace, plugin-spec fetch and the Impo
+- [All-Hands-AI/OpenHands#20802](https://github.com/All-Hands-AI/OpenHands/issues/20802) | 2026-12-16 | 0c |  | [Bug]: Stale Settings > Application tab reverts saved Git name and email
+- [All-Hands-AI/OpenHands#20812](https://github.com/All-Hands-AI/OpenHands/issues/20812) | 2026-12-17 | 0c |  | [Bug]: The Once frequency is saved as a yearly cron, so it runs again every year
+- [All-Hands-AI/OpenHands#20814](https://github.com/All-Hands-AI/OpenHands/issues/20814) | 2026-12-17 | 0c |  | [Bug]: Git actions and Macros overwrite the typed message without warning
+- [All-Hands-AI/OpenHands#20817](https://github.com/All-Hands-AI/OpenHands/issues/20817) | 2026-12-17 | 0c |  | [Bug]: Git actions menu is not keyboard-operable: focus stays on the button
+- [Arize-ai/phoenix#18849](https://github.com/Arize-ai/phoenix/issues/18849) | 2026-12-16 | 1c | enhancement,needs information,size:L,c/agents,factory-triage-issue | Sandboxes / Environments
+- [Arize-ai/phoenix#18851](https://github.com/Arize-ai/phoenix/issues/18851) | 2026-12-16 | 1c | enhancement,needs information,size:L,factory-triage-issue | [agents] agent definitions
+- [Arize-ai/phoenix#18852](https://github.com/Arize-ai/phoenix/issues/18852) | 2026-12-16 | 0c | enhancement,needs information,size:M,c/agents,factory-triage-issue | Add a /goal setting skill for PXI
+- [Arize-ai/phoenix#18871](https://github.com/Arize-ai/phoenix/issues/18871) | 2026-12-16 | 0c | c/evals,size:M,factory-triage-issue,ci-failure,ci-intermittent | [ci] Playwright nightly: `lists the dataset's examples on the test bench` (code-evaluators
+- [BerriAI/litellm#59335](https://github.com/BerriAI/litellm/issues/59335) | 2026-12-17 | 0c | enhancement,priority:p3,domain:observability | [Feature]: add token speed show at log
+- [confident-ai/deepeval#4152](https://github.com/confident-ai/deepeval/issues/4152) | 2026-12-15 | 0c |  | Gemini retry policy is silently disabled when it fails to build
+- [deepset-ai/haystack#14262](https://github.com/deepset-ai/haystack/issues/14262) | 2026-12-15 | 1c | handled internally | Agree on `top_k=0` semantics and modify implementations accordingly
+- [deepset-ai/haystack#14290](https://github.com/deepset-ai/haystack/issues/14290) | 2026-12-16 | 0c | handled internally | Omitted inputs in Haystack pipelines: open questions
+- [deepspeedai/DeepSpeed#9308](https://github.com/deepspeedai/DeepSpeed/issues/9308) | 2026-12-15 | 0c | bug,training | [BUG] ZeRO-3 checkpoint round trips change quantized frozen weights without any training s
+- [deepspeedai/DeepSpeed#9321](https://github.com/deepspeedai/DeepSpeed/issues/9321) | 2026-12-16 | 0c |  | [BUG] TiledMLP: ZeRO never reduces the MLP gradients when torch.chunk returns fewer than `
+- [deepspeedai/DeepSpeed#9323](https://github.com/deepspeedai/DeepSpeed/issues/9323) | 2026-12-17 | 0c |  | AutoTP: GPTBigCode's replicated K/V rows are counted once per tensor-parallel rank in the 
+- [deepspeedai/DeepSpeed#9324](https://github.com/deepspeedai/DeepSpeed/issues/9324) | 2026-12-17 | 0c |  | [BUG] Native MoE under Ulysses SP mixes up tokens across SP ranks and divides expert grads
+- [facebookresearch/faiss#6118](https://github.com/facebookresearch/faiss/issues/6118) | 2026-12-17 | 0c |  | [Feature Request] Ascend NPU upstream plan: hardware CI validated, seeking agreement on me
+- [ggml-org/llama.cpp#34941](https://github.com/ggml-org/llama.cpp/issues/34941) | 2026-12-16 | 1c |  | Eval bug: [SYCL] conv2d-dw bf16 kernel-type assert aborts E2E (rc=134) in prefill AND deco
+- [ggml-org/llama.cpp#34943](https://github.com/ggml-org/llama.cpp/issues/34943) | 2026-12-16 | 1c | bug-unconfirmed | Eval bug: Eval bug: ~2x slower generation and ~50% GPU utilisation with MTP + --split-mode
+- [ggml-org/llama.cpp#34949](https://github.com/ggml-org/llama.cpp/issues/34949) | 2026-12-16 | 0c | bug-unconfirmed | Eval bug: CUDA error: too many resources requested for launch in ggml_cuda_op_rms_norm_fus
+- [ggml-org/llama.cpp#34954](https://github.com/ggml-org/llama.cpp/issues/34954) | 2026-12-16 | 0c | bug-unconfirmed | Misc. bug:
+- [huggingface/diffusers#15630](https://github.com/huggingface/diffusers/issues/15630) | 2026-12-16 | 1c | bug | MiniMax-H3 with 4-bit `device_map="auto"` can land on one GPU or fail during a sharded for
+- [huggingface/diffusers#15633](https://github.com/huggingface/diffusers/issues/15633) | 2026-12-16 | 1c | New model/pipeline/scheduler | Add native support for ACE Music V1 Flash
+- [huggingface/diffusers#15641](https://github.com/huggingface/diffusers/issues/15641) | 2026-12-16 | 0c |  | [Ideogram 4.6] Possible Inference optimizations and less VRAM use
+- [huggingface/peft#4336](https://github.com/huggingface/peft/issues/4336) | 2026-12-15 | 1c | post-v1 | IA³ add_weighted_adapter can zero out a layer when the second adapter has weight 0
+- [huggingface/peft#4354](https://github.com/huggingface/peft/issues/4354) | 2026-12-16 | 0c |  | aLoRA (#3847) regressions: lora_dropout ignored, 2D input crashes/mis-broadcasts, in-place
+- [huggingface/smolagents#3474](https://github.com/huggingface/smolagents/issues/3474) | 2026-12-16 | 0c | enhancement | ENH: Add Sandcovery as a remote Python executor for CodeAgent
+- [huggingface/smolagents#3486](https://github.com/huggingface/smolagents/issues/3486) | 2026-12-16 | 1c |  | BUG: WebSearchTool reports a DuckDuckGo bot challenge as "No results found! Try a less res
+- [huggingface/tokenizers#2878](https://github.com/huggingface/tokenizers/issues/2878) | 2026-12-16 | 0c |  | Windows 11 Code Integrity blocks import of tokenizers 1.0.0 win_amd64 wheel (tokenizers.py
+- [jlowin/fastmcp#7444](https://github.com/jlowin/fastmcp/issues/7444) | 2026-12-16 | 0c | documentation,server,needs:triage,lang:python | Four docs anchors point at renamed headings (sampling, elicitation, claude-desktop x2)
+- [jlowin/fastmcp#7459](https://github.com/jlowin/fastmcp/issues/7459) | 2026-12-16 | 1c | bug,openapi,needs:triage,lang:python | from_openapi tools parse text/plain responses as JSON (1.10 becomes 1.1, NaN fails)
+- [jlowin/fastmcp#7466](https://github.com/jlowin/fastmcp/issues/7466) | 2026-12-16 | 0c | enhancement,auth,needs:triage,lang:python | Accept the authorization server issuer as the audience of CIMD private_key_jwt client asse
+- [jlowin/fastmcp#7467](https://github.com/jlowin/fastmcp/issues/7467) | 2026-12-16 | 0c | enhancement,auth,needs:triage,lang:python | Support Workload Authorization Grants (WAG) in FastMCP’s OAuthProxy
+- [jlowin/fastmcp#7471](https://github.com/jlowin/fastmcp/issues/7471) | 2026-12-16 | 0c | enhancement,server,needs:triage,lang:ts | TypeScript: should out-of-range tool arguments return an isError result?
+- [jlowin/fastmcp#7472](https://github.com/jlowin/fastmcp/issues/7472) | 2026-12-16 | 0c | bug,server,needs:triage,lang:python | Namespaced `file:///` resource is listed but unreadable once the server is proxied or moun
+- [lancedb/lancedb#5808](https://github.com/lancedb/lancedb/issues/5808) | 2026-12-15 | 0c |  | Should Python ingestion reject infinite embedding components?
+- [lancedb/lancedb#5886](https://github.com/lancedb/lancedb/issues/5886) | 2026-12-16 | 0c |  | Python vector inference misses LargeList multivector columns
+- [lancedb/lancedb#6055](https://github.com/lancedb/lancedb/issues/6055) | 2026-12-17 | 0c | ci | PyPI Publish Failed (free-threaded-windows)
+- [lancedb/lancedb#6083](https://github.com/lancedb/lancedb/issues/6083) | 2026-12-17 | 0c |  | rfc(remote): unify HTTP execution and idempotency-aware RetryPolicy across rust/lancedb/sr
+- [lancedb/lancedb#6085](https://github.com/lancedb/lancedb/issues/6085) | 2026-12-17 | 0c | ci | Build and publish Java packages Failed (publish)
+- [lancedb/lancedb#6087](https://github.com/lancedb/lancedb/issues/6087) | 2026-12-17 | 0c | ci | PyPI Publish Failed (windows)
+- [langchain4j/langchain4j-community#988](https://github.com/langchain4j/langchain4j-community/issues/988) | 2026-12-15 | 0c |  | [FEATURE] Nace Drex Router as a ModelRoutingStrategy
+- [langchain-ai/langchainjs#12549](https://github.com/langchain-ai/langchainjs/issues/12549) | 2026-12-15 | 1c |  | v1 agent skips tool calls when IDs repeat across assistant turns
+- [langchain-ai/langgraph#10204](https://github.com/langchain-ai/langgraph/issues/10204) | 2026-12-16 | 1c | external | Strict msgpack: subclasses of state-schema types are blocked and silently degraded on resu
+- [Lightning-AI/pytorch-lightning#22362](https://github.com/Lightning-AI/pytorch-lightning/issues/22362) | 2026-12-15 | 0c | ver: 2.6.x,ver: 2.7.x | `ModelParallelStrategy`: tensor-parallel ranks get different augmentations with `seed_ever
+- [LMCache/LMCache#7545](https://github.com/LMCache/LMCache/issues/7545) | 2026-12-17 | 1c |  | [Rust][raw-block] Phase 3: split the native Rust core from the PyO3 binding
+- [mem0ai/mem0#8340](https://github.com/mem0ai/mem0/issues/8340) | 2026-12-16 | 0c | sdk-python,vector-store | Dashboard: wrong current password on Settings retries 19 times, then logs you out
+- [mem0ai/mem0#8341](https://github.com/mem0ai/mem0/issues/8341) | 2026-12-16 | 0c | sdk-python,vector-store | get_all() returns no live memories when a user has many expired ones
+- [mem0ai/mem0#8343](https://github.com/mem0ai/mem0/issues/8343) | 2026-12-17 | 0c | sdk-python,rest-api | Entities page cannot delete a user whose ID contains "/" (404 Not Found)
+- [microsoft/agent-framework#10758](https://github.com/microsoft/agent-framework/issues/10758) | 2026-12-14 | 0c | python,triage | Python: Add ClickHouse Loom to the community projects catalog
+- [microsoft/agent-framework#10768](https://github.com/microsoft/agent-framework/issues/10768) | 2026-12-15 | 0c | .NET,triage | .NET: Opt in to client function tools in Foundry Responses hosting
+- [microsoft/agent-framework#10769](https://github.com/microsoft/agent-framework/issues/10769) | 2026-12-15 | 1c | python,triage | Python: adding two text Content objects can attach a local citation to the wrong text
+- [microsoft/agent-framework#10785](https://github.com/microsoft/agent-framework/issues/10785) | 2026-12-16 | 0c | .NET,triage | .NET: AgentSkillsProviderBuilder requires a script runner for file skills that have no scr
+- [microsoft/agent-framework#10787](https://github.com/microsoft/agent-framework/issues/10787) | 2026-12-16 | 0c | python,triage | Add HydraDB-powered enterprise context graphs and evaluation-driven agent learning
+- [microsoft/agent-framework#10791](https://github.com/microsoft/agent-framework/issues/10791) | 2026-12-16 | 0c | python,triage | Python: [Bug]: hosting-a2a can't serve workflows whose input type is a union of models or 
+- [microsoft/agent-framework#10793](https://github.com/microsoft/agent-framework/issues/10793) | 2026-12-16 | 0c | python,triage | Python: [Bug]: hosting-a2a advertises octet-stream for RootModel[bytes] workflow outputs b
+- [microsoft/agent-framework#10795](https://github.com/microsoft/agent-framework/issues/10795) | 2026-12-17 | 0c | python,triage | Python: [Bug]: ChatResponse.from_updates leaves merge_mode on text inside MCP tool results
+- [microsoft/onnxruntime#34616](https://github.com/microsoft/onnxruntime/issues/34616) | 2026-12-15 | 0c | ep:OpenVINO | [OpenVINO EP] Unvalidated EPContext blob forwarded to ov::Core::import_model
+- [microsoft/onnxruntime#34629](https://github.com/microsoft/onnxruntime/issues/34629) | 2026-12-16 | 0c |  | Three docs links point at removed server files (predict.proto, prediction_service.proto, i
+- [microsoft/onnxruntime#34636](https://github.com/microsoft/onnxruntime/issues/34636) | 2026-12-16 | 0c | build | [Build] GCC 11 compilation failure in HyperConnectionLowRankMix test on Ubuntu amd64
+- [microsoft/onnxruntime#34644](https://github.com/microsoft/onnxruntime/issues/34644) | 2026-12-17 | 1c |  | PyPI onnxruntime-gpu 1.32.0 release is missing cherry pick round 1
+- [microsoft/onnxruntime#34650](https://github.com/microsoft/onnxruntime/issues/34650) | 2026-12-17 | 0c | feature request,platform:web,ep:WebNN,ep:WebGPU | [Feature Request] [WebGPU EP] Mappable I/O allocator on UMA devices to reduce per-run host
+- [microsoft/semantic-kernel#15057](https://github.com/microsoft/semantic-kernel/issues/15057) | 2026-12-14 | 0c |  | Python: keep MCP tool annotations on kernel function metadata
+- [microsoft/semantic-kernel#15059](https://github.com/microsoft/semantic-kernel/issues/15059) | 2026-12-14 | 1c |  | Samples docs link to connectors/memory and search_engine paths that no longer exist
+- [milvus-io/milvus#57007](https://github.com/milvus-io/milvus/issues/57007) | 2026-12-16 | 0c | kind/enhancement | [Enhancement]: Escalate QueryCoord channel/segment task timeout on DeadlineExceeded retry
+- [milvus-io/milvus#57008](https://github.com/milvus-io/milvus/issues/57008) | 2026-12-16 | 0c |  | [Enhancement]: Make external collection refresh reuse segments safely across snapshots
+- [milvus-io/milvus#57017](https://github.com/milvus-io/milvus/issues/57017) | 2026-12-16 | 0c | kind/enhancement | [Enhancement]: Re-enable schema-safe insert micro-batching in delegator data sync pipeline
+- [milvus-io/milvus#57018](https://github.com/milvus-io/milvus/issues/57018) | 2026-12-16 | 0c | kind/enhancement | [Enhancement]: Downgrade per-batch "insert into growing segment" log in delegator hot path
+- [ml-explore/mlx#5151](https://github.com/ml-explore/mlx/issues/5151) | 2026-12-15 | 0c |  | The ability to precompile metal kernels.
+- [ml-explore/mlx#5157](https://github.com/ml-explore/mlx/issues/5157) | 2026-12-15 | 0c | bug | `mx.fast.metal_kernel`: two kernels whose template arguments differ only by name share one
+- [ml-explore/mlx#5165](https://github.com/ml-explore/mlx/issues/5165) | 2026-12-16 | 1c |  | [BUG] metal sdpa returns NaN's for non causal attention with window size near INT_MAX
+- [ml-explore/mlx#5168](https://github.com/ml-explore/mlx/issues/5168) | 2026-12-16 | 0c |  | [BUG] Metal VJP raises `NYI: attention sinks` for frozen SDPA sinks
+- [modelcontextprotocol/inspector#3327](https://github.com/modelcontextprotocol/inspector/issues/3327) | 2026-12-14 | 0c |  | v2: ManagedRequestorTasksState and Paged*State stores do not reload on sessionReauthorized
+- [modelcontextprotocol/inspector#3329](https://github.com/modelcontextprotocol/inspector/issues/3329) | 2026-12-15 | 0c |  | mcpdo: Allow idle stdio connections to close automatically after a configurable timeout
+- [modelcontextprotocol/inspector#3330](https://github.com/modelcontextprotocol/inspector/issues/3330) | 2026-12-17 | 0c | dependencies,v2,chore | chore(deps): upgrade the MCP Apps extension SDK to 2.2.0
+- [modelcontextprotocol/python-sdk#4129](https://github.com/modelcontextprotocol/python-sdk/issues/4129) | 2026-12-16 | 0c |  | OAuth client: allow opt-out of implicit prompt=consent while retaining offline_access
+- [modelcontextprotocol/servers#5970](https://github.com/modelcontextprotocol/servers/issues/5970) | 2026-12-14 | 0c | enhancement,v2 | filesystem: opt-in compact JSON output for directory_tree
+- [modelcontextprotocol/servers#5972](https://github.com/modelcontextprotocol/servers/issues/5972) | 2026-12-16 | 0c |  | git: git_checkout treats <hex>-dirty tracked filename as pathspec, silently discarding unc
+- [modelcontextprotocol/servers#5973](https://github.com/modelcontextprotocol/servers/issues/5973) | 2026-12-16 | 0c |  | git: git_reset leaves MERGE_HEAD/CHERRY_PICK_HEAD intact, causing a subsequent git_commit 
+- [modelcontextprotocol/servers#5974](https://github.com/modelcontextprotocol/servers/issues/5974) | 2026-12-16 | 1c |  | git: git_create_branch accepts reserved ref name 'HEAD', creating refs/heads/HEAD and hija
+- [modelcontextprotocol/servers#5975](https://github.com/modelcontextprotocol/servers/issues/5975) | 2026-12-16 | 0c |  | filesystem: edit_file reindentLine multiplies space indentation when oldText mixes a tab a
+- [modelcontextprotocol/typescript-sdk#3340](https://github.com/modelcontextprotocol/typescript-sdk/issues/3340) | 2026-12-16 | 0c |  | [v1.x] The hono ^4 dependency puts a second Hono next to an app's Hono 5
+- [modelscope/ms-swift#10814](https://github.com/modelscope/ms-swift/issues/10814) | 2026-12-15 | 0c |  | [Megatron] Track incorrect results when importing non-power-of-two FP8 block scales on Bla
+- [modelscope/ms-swift#10825](https://github.com/modelscope/ms-swift/issues/10825) | 2026-12-16 | 0c | bug | FSDP + Sequence Parallel: "all tensors to be on the same device"
+- [modelscope/ms-swift#10829](https://github.com/modelscope/ms-swift/issues/10829) | 2026-12-16 | 0c | bug | [Bug] 同时开启 FSDP2 和 liger kernel 时，融合交叉熵与分片权重不兼容：报错，或静默回落到 fp32 导致训练慢 16 倍
+- [modelscope/ms-swift#10839](https://github.com/modelscope/ms-swift/issues/10839) | 2026-12-17 | 0c |  | Ray Megatron GRPO/GKD: gc.collect() after every train_step takes about 260 ms and frees no
+- [modelscope/ms-swift#10841](https://github.com/modelscope/ms-swift/issues/10841) | 2026-12-17 | 0c | bug | Rollout encoding can unmask EOS and add extra labels before tool results
+- [ollama/ollama#20594](https://github.com/ollama/ollama/issues/20594) | 2026-12-16 | 0c | bug | MLX: panic "speculation: cache restore to N failed" when prefilling large prompts (qwen4_m
+- [ollama/ollama#20598](https://github.com/ollama/ollama/issues/20598) | 2026-12-16 | 1c |  | openai: reasoning_effort "xhigh" still rewritten to "max" (HTTP 500) on Qwen4 GGUFs when G
+- [ollama/ollama#20600](https://github.com/ollama/ollama/issues/20600) | 2026-12-16 | 0c |  | Model request: Add Clef 2 to Ollama Cloud
+- [ollama/ollama#20601](https://github.com/ollama/ollama/issues/20601) | 2026-12-16 | 0c | bug | 0.40.22 / llama.cpp b13085: llama-server GPF in std::regex during --fit (intermittent, Qwe
+- [ollama/ollama#20608](https://github.com/ollama/ollama/issues/20608) | 2026-12-17 | 0c |  | qwen3-coder: tool call written after text, without `<tool_call>`, is returned as content
+- [openai/openai-agents-python#6722](https://github.com/openai/openai-agents-python/issues/6722) | 2026-12-14 | 0c |  | BaseSandboxSession: cached path-resolver helper in /tmp/openai-agents/bin is only checked 
+- [openai/openai-agents-python#6781](https://github.com/openai/openai-agents-python/issues/6781) | 2026-12-16 | 0c |  | Speed up CI and local test suite (~9-10x on Windows, 42x on realtime Playwright, parallel 
+- [open-telemetry/opentelemetry-java#9140](https://github.com/open-telemetry/opentelemetry-java/issues/9140) | 2026-12-14 | 1c |  | Component loader used to load declarative config YAML parser, mapper should be configurabl
+- [open-telemetry/opentelemetry-java#9141](https://github.com/open-telemetry/opentelemetry-java/issues/9141) | 2026-12-15 | 0c |  | Implement span type
+- [open-telemetry/semantic-conventions#4497](https://github.com/open-telemetry/semantic-conventions/issues/4497) | 2026-12-17 | 0c |  | Workflow failed: Daily link check (#527)
+- [openvinotoolkit/openvino#41239](https://github.com/openvinotoolkit/openvino/issues/41239) | 2026-12-17 | 0c |  | [Bug]: [NPU] Wrong results for attention-mask arithmetic when batch > 1 and sequence lengt
+- [pydantic/pydantic-ai#18364](https://github.com/pydantic/pydantic-ai/issues/18364) | 2026-12-16 | 0c | flake | Flaky tests/test_durable_exec TestPrefect.test_case[LogfireMCP]
+- [pytorch/pytorch#209994](https://github.com/pytorch/pytorch/issues/209994) | 2026-12-17 | 0c | triage review,module: correctness (silent),module: fft,module: meta tensors,oncall: pt2,module: fakeTensor,module: pt2-dispatcher,bot-triaged | [torch.compile] CUDA rfft infers incorrect output strides for misaligned inputs, causing s
+- [pytorch/pytorch#209995](https://github.com/pytorch/pytorch/issues/209995) | 2026-12-17 | 0c | module: rocm,triaged,enhancement,has workaround,module: cuda graphs,bot-triaged | [ROCm] Support HIP graph capture when multiple side streams first use hipBLASLt during cap
+- [pytorch/pytorch#210002](https://github.com/pytorch/pytorch/issues/210002) | 2026-12-17 | 0c | triage review,oncall: distributed,has workaround,module: correctness (silent),module: pipelining,bot-triaged,oncall: distributed parallelisms,release triage | [pipelining] With scale_grads=True, the `.grad` of a parameter shared by two stages on one
+- [pytorch/pytorch#210003](https://github.com/pytorch/pytorch/issues/210003) | 2026-12-17 | 0c | triage review,oncall: distributed,module: correctness (silent),module: pipelining,bot-triaged,oncall: distributed parallelisms,release triage | [pipelining] `eval()` on ScheduleGPipe / Schedule1F1B can divide the existing `.grad` by n
+- [pytorch/pytorch#210016](https://github.com/pytorch/pytorch/issues/210016) | 2026-12-17 | 1c | triage review,module: error checking,module: correctness (silent),oncall: pt2,module: dynamo,bot-triaged | [dynamo] range slice with zero step is silently ignored under torch.compile
+- [qdrant/qdrant#12191](https://github.com/qdrant/qdrant/issues/12191) | 2026-12-17 | 0c |  | Release web UI with fixed tar and react-router: 25 HIGH CVEs reported in v1.20.4 image
+- [ray-project/ray#69160](https://github.com/ray-project/ray/issues/69160) | 2026-12-16 | 0c | community-backlog | [Autoscaler][V2] Node types out of cloud capacity keep being selected instead of falling b
+- [ray-project/ray#69179](https://github.com/ray-project/ray/issues/69179) | 2026-12-17 | 0c | enhancement,triage | Trend-Aware Early Stopping Scheduler for Ray Tune
+- [sgl-project/sglang#58952](https://github.com/sgl-project/sglang/issues/58952) | 2026-12-17 | 0c |  | [Bug] An explicit `max_new_tokens` that fits the KV pool is still lowered by `page_size + 
+- [tracel-ai/burn#6877](https://github.com/tracel-ai/burn/issues/6877) | 2026-12-15 | 0c |  | `Tensor::cast` converts `true` to zero when casting a Boolean tensor to `I64` on WebGPU
+- [tracel-ai/burn#6901](https://github.com/tracel-ai/burn/issues/6901) | 2026-12-16 | 0c |  | sqrt's gradient at -0 is +inf instead of -inf, and depends on pow(0, -0.5) at 0
+- [tracel-ai/burn#6912](https://github.com/tracel-ai/burn/issues/6912) | 2026-12-16 | 0c |  | Test Flex unsigned argmax and argmin at both ends of a tensor
+- [tracel-ai/burn#6917](https://github.com/tracel-ai/burn/issues/6917) | 2026-12-17 | 0c |  | BatchNorm updates running_var with the biased batch variance (PyTorch uses the unbiased on
+- [traceloop/openllmetry#4925](https://github.com/traceloop/openllmetry/issues/4925) | 2026-12-17 | 0c |  | 🐛 Bug Report: LangChain: LangGraph `interrupt()` marks the node span as ERROR
+- [UKGovernmentBEIS/inspect_ai#7375](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7375) | 2026-12-15 | 0c | deferred | Retrying a `--no-score` run reports metrics computed over only the re-run samples
+- [UKGovernmentBEIS/inspect_ai#7376](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7376) | 2026-12-15 | 1c | deferred | `inspect eval <dir>` with several models skips tasks for every model after the first when 
+- [UKGovernmentBEIS/inspect_ai#7377](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7377) | 2026-12-15 | 1c | deferred | `inspect eval-retry` loses the `base_url` of a vLLM grader role, so the retry grades on an
+- [UKGovernmentBEIS/inspect_ai#7378](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7378) | 2026-12-15 | 0c | deferred | 兆 parses as 10^6 alone but 10^12 with a coefficient
+- [vllm-project/vllm#75148](https://github.com/vllm-project/vllm/issues/75148) | 2026-12-17 | 1c | rocm,minimax | [ROCm][AMD] MiniMax-M3.1-Flash gfx950 / MI355X Performance Optimization (vLLM)
+- [volcengine/verl#9321](https://github.com/volcengine/verl/issues/9321) | 2026-12-17 | 0c |  | [Question] Timeline for Qwen4-35B-A3B GRPO with Megatron and vLLM
+
