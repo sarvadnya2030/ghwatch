@@ -1,6 +1,6 @@
 # ghwatch
 Watches AI repos for new, likely-free issues. Read-only on the watched repos.
 
-- Actions runs hourly and comments new hits on the "New issues" issue.
+- Runs from a local cron every 30 minutes (`watch_issues.sh`). The Actions workflow is included but switched off.
 - Locally: `./ghwatch [list [filter] | run | add owner/repo | check owner/repo#N]`
-- The workflow commits `seen.txt` and `NEW_ISSUES.md`; `git pull` before editing `repos.txt`.
+- `NEW_ISSUES.md` here is a snapshot, not live.
