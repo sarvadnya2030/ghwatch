@@ -4,6 +4,7 @@
 # New hits go to NEW_ISSUES.md (newest first, labeled issues starred) and a desktop notification. Each is reported once.
 set -u
 export DIR="$(cd "$(dirname "$0")" && pwd)"
+exec 9>"$DIR/.lock"; flock -n 9 || exit 0   # one scan at a time
 export GH_TOKEN="${GH_TOKEN:-$(gh auth token -u sarvadnya2030 2>/dev/null)}"
 export SKIP_HW; SKIP_HW=$(<"$DIR/skip.regex")   # hardware/OS we do not have (ours: Linux, CPU, A5000 16GB, 2070 8GB)
 export SEEN="$DIR/seen.txt"; OUT="$DIR/NEW_ISSUES.md"; touch "$SEEN"

@@ -1,3 +1,452 @@
+## 2026-12-17 14:21
+- [a2aproject/A2A#2654](https://github.com/a2aproject/A2A/issues/2654) | 2026-12-15 | 0c |  | Add Greek to the README language menu
+- [aaif-goose/goose#14235](https://github.com/aaif-goose/goose/issues/14235) | 2026-12-14 | 1c |  | [Distribution Feature] Offer tar.gz archive for Linux desktop version of goose
+- [aaif-goose/goose#14255](https://github.com/aaif-goose/goose/issues/14255) | 2026-12-15 | 0c |  | OpenRouter login: send key_label so the created key is not named localhost:3000
+- [affaan-m/ECC#4325](https://github.com/affaan-m/ECC/issues/4325) | 2026-12-15 | 0c |  | [Copilot]
+- [ahujasid/mcp-for-blender#476](https://github.com/ahujasid/mcp-for-blender/issues/476) | 2026-12-16 | 1c |  | Proposal: Add JANCTION Render as an optional Cloud Rendering provider
+- [ahujasid/mcp-for-blender#478](https://github.com/ahujasid/mcp-for-blender/issues/478) | 2026-12-16 | 0c |  | Defer the Blender add-on connection until a request needs it, including for discovery-only
+- [ai-dynamo/dynamo#21079](https://github.com/ai-dynamo/dynamo/issues/21079) | 2026-12-16 | 0c | ci | Add Datadog monitoring to the DSv4 aggregated nightly
+- [ai-dynamo/dynamo#21087](https://github.com/ai-dynamo/dynamo/issues/21087) | 2026-12-17 | 0c | enhancement,deployment::k8s,router,discovery,dep:draft,dep:lightweight,sig-router | DEP (light): Global Frontend connects to the PoolRelays that Global Discovery lists
+- [AI-Hypercomputer/maxtext#7071](https://github.com/AI-Hypercomputer/maxtext/issues/7071) | 2026-12-16 | 0c |  | Sparse MoE gives wrong output and gradients with ici_tensor_sequence_parallelism > 1
+- [AI-Hypercomputer/maxtext#7072](https://github.com/AI-Hypercomputer/maxtext/issues/7072) | 2026-12-16 | 0c |  | Sparse-path load-balance loss is computed per sequence chunk under context parallelism, so
+- [alirezarezvani/claude-skills#1218](https://github.com/alirezarezvani/claude-skills/issues/1218) | 2026-12-15 | 0c |  | [BUG] ai_cost_economics.py undercounts self-hosted GPU cost by up to 4x for 70b-class
+- [alirezarezvani/claude-skills#1219](https://github.com/alirezarezvani/claude-skills/issues/1219) | 2026-12-15 | 0c |  | [IMPROVEMENT] chief-ai-officer-advisor: outdated model prices, breakeven range and paths
+- [Anil-matcha/Open-Generative-AI#450](https://github.com/Anil-matcha/Open-Generative-AI/issues/450) | 2026-12-17 | 0c |  | ki bilder
+- [anthropics/claude-plugins-official#7368](https://github.com/anthropics/claude-plugins-official/issues/7368) | 2026-12-14 | 1c |  | Salom
+- [anthropics/claude-plugins-official#7371](https://github.com/anthropics/claude-plugins-official/issues/7371) | 2026-12-14 | 0c |  | Remotion
+- [anthropics/claude-plugins-official#7378](https://github.com/anthropics/claude-plugins-official/issues/7378) | 2026-12-15 | 0c |  | claude-security 0.13.1: resuming a scan re-runs finished panel verifiers (third vote chang
+- [anthropics/claude-plugins-official#7379](https://github.com/anthropics/claude-plugins-official/issues/7379) | 2026-12-16 | 0c |  | انستقرام
+- [anthropics/claude-plugins-official#7380](https://github.com/anthropics/claude-plugins-official/issues/7380) | 2026-12-16 | 0c |  | انستقرام
+- [anthropics/claude-plugins-official#7381](https://github.com/anthropics/claude-plugins-official/issues/7381) | 2026-12-16 | 1c |  | skillprint footprint of anthropics/claude-plugins-official: heads-up before we publish
+- [anthropics/claude-plugins-official#7383](https://github.com/anthropics/claude-plugins-official/issues/7383) | 2026-12-16 | 0c |  | skill-creator: removing run_eval's first-tool-call early return (#1357) causes false posit
+- [anthropics/claude-plugins-official#7385](https://github.com/anthropics/claude-plugins-official/issues/7385) | 2026-12-16 | 0c |  | claude-md-improver: add disable-model-invocation: true so the skill runs only when a human
+- [anthropics/claude-plugins-official#7386](https://github.com/anthropics/claude-plugins-official/issues/7386) | 2026-12-17 | 0c |  | iMessage channel: self-chat not detected (SELF set misses the owner's own phone number)
+- [Arize-ai/phoenix#18879](https://github.com/Arize-ai/phoenix/issues/18879) | 2026-12-17 | 1c | bug,size:S,c/client,factory-triage-issue | log_span_annotations_dataframe sends annotator_kind as null when some rows have a missing 
+- [AtomicBot-ai/Atomic-Chat#523](https://github.com/AtomicBot-ai/Atomic-Chat/issues/523) | 2026-12-16 | 0c |  | Attribution and licensing for Unsloth code in Atomic Chat
+- [BerriAI/litellm#59367](https://github.com/BerriAI/litellm/issues/59367) | 2026-12-17 | 0c |  | Confirm CVE-2026-136540 fix coverage on LiteLLM 1.108.x
+- [BerriAI/litellm#59370](https://github.com/BerriAI/litellm/issues/59370) | 2026-12-17 | 0c | bug | Updating an existing key in InMemoryCache evicts another entry when the cache is full
+- [bghira/SimpleTuner#3946](https://github.com/bghira/SimpleTuner/issues/3946) | 2026-12-15 | 0c | enhancement,webui,api | Cloudflare-native worker transport, Durable Objects relay, and unified Cloud tab
+- [BitterSecurity/Decepticon#1548](https://github.com/BitterSecurity/Decepticon/issues/1548) | 2026-12-17 | 1c |  | fix(work): serialize concurrent SQLite work-store initialization
+- [BitterSecurity/Decepticon#1555](https://github.com/BitterSecurity/Decepticon/issues/1555) | 2026-12-17 | 0c |  | Post-reconnaissance dispatch/plan-resumption failure — orchestrator cannot transition out 
+- [BitterSecurity/Decepticon#1566](https://github.com/BitterSecurity/Decepticon/issues/1566) | 2026-12-17 | 0c | bug | decepticon attach fails with "sandbox attached to another engagement" even on a fresh inst
+- [career-ops-hq/career-ops#9361](https://github.com/career-ops-hq/career-ops/issues/9361) | 2026-12-16 | 0c | enhancement,🔧 scripts | feat: bypass LinkedIn when the original employer job URL is known
+- [career-ops-hq/career-ops#9389](https://github.com/career-ops-hq/career-ops/issues/9389) | 2026-12-17 | 1c |  | feat: support isolated career profiles and automatic resume selection
+- [charmbracelet/crush#4739](https://github.com/charmbracelet/crush/issues/4739) | 2026-12-16 | 0c | area: releasing | Provenance attestation in npm is missing since v0.98.0
+- [charmbracelet/crush#4750](https://github.com/charmbracelet/crush/issues/4750) | 2026-12-17 | 0c | provider: google gemini,area: session | Gemini sessions break on the second turn in v1.0.0: "Invalid thought signature"
+- [cheaper-inference/OmniRoute#23100](https://github.com/cheaper-inference/OmniRoute/issues/23100) | 2026-12-16 | 0c | enhancement | fix(mcp): Add readOnlyHint annotations to read-only MCP tools
+- [cheaper-inference/OmniRoute#23109](https://github.com/cheaper-inference/OmniRoute/issues/23109) | 2026-12-16 | 0c |  | fix(combo): nested execute dispatch bypasses parent comboTimeoutMs enforcement
+- [cheaper-inference/OmniRoute#23110](https://github.com/cheaper-inference/OmniRoute/issues/23110) | 2026-12-16 | 0c | bug | fix(resilience): Wait for Cooldown never engages for Codex overload errors, and its total 
+- [cheaper-inference/OmniRoute#23113](https://github.com/cheaper-inference/OmniRoute/issues/23113) | 2026-12-16 | 0c |  | feat(providers): first-class Amazon Bedrock Mantle support with endpoint-aware model disco
+- [cheaper-inference/OmniRoute#23114](https://github.com/cheaper-inference/OmniRoute/issues/23114) | 2026-12-16 | 0c | enhancement | feat(dashboard): choose the API key when creating or importing a memory
+- [CherryHQ/cherry-studio#28386](https://github.com/CherryHQ/cherry-studio/issues/28386) | 2026-12-17 | 1c | bug,p2,models,chat,needs-info,provider | [Bug]: Normal chat with cherryin:deepseek/deepseek-v4-pro fails HTTP 400 "Mismatch type **
+- [code-yeongyu/oh-my-openagent#16918](https://github.com/code-yeongyu/oh-my-openagent/issues/16918) | 2026-12-15 | 0c |  | Cold 'omo daemon run --pinned' answers its ensure 4.5-7.5 s after start; ~3.5 s go before 
+- [code-yeongyu/oh-my-openagent#16952](https://github.com/code-yeongyu/oh-my-openagent/issues/16952) | 2026-12-16 | 0c |  | N-Whys: dev keeps stale generated artifacts and goldens after pin bumps and source changes
+- [code-yeongyu/oh-my-openagent#16969](https://github.com/code-yeongyu/oh-my-openagent/issues/16969) | 2026-12-16 | 1c |  | Pin package version for global install in agent-browser
+- [code-yeongyu/oh-my-openagent#16973](https://github.com/code-yeongyu/oh-my-openagent/issues/16973) | 2026-12-16 | 1c |  | Beta publish is red
+- [code-yeongyu/oh-my-openagent#16986](https://github.com/code-yeongyu/oh-my-openagent/issues/16986) | 2026-12-16 | 0c |  | [Bug]: 5.1.130 injects the `senpi-task.usage` notice after the first assistant reply, waki
+- [code-yeongyu/oh-my-openagent#16990](https://github.com/code-yeongyu/oh-my-openagent/issues/16990) | 2026-12-16 | 0c |  | [Bug]: memory extension facts queue: oversized entry parks forever and blocks compaction -
+- [code-yeongyu/oh-my-openagent#17013](https://github.com/code-yeongyu/oh-my-openagent/issues/17013) | 2026-12-16 | 0c |  | Device service stuck Connecting: roster stops 'deterministic', sends fail with invalid_rec
+- [code-yeongyu/oh-my-openagent#17016](https://github.com/code-yeongyu/oh-my-openagent/issues/17016) | 2026-12-16 | 0c |  | SDK shared chunk has 50 B of headroom: lazy-load the sign-in handoff cause text
+- [code-yeongyu/oh-my-openagent#17020](https://github.com/code-yeongyu/oh-my-openagent/issues/17020) | 2026-12-16 | 1c |  | A non-interactive 'omo remote devices' with no sign-in opens a 'Link this device' browser 
+- [code-yeongyu/oh-my-openagent#17027](https://github.com/code-yeongyu/oh-my-openagent/issues/17027) | 2026-12-17 | 0c |  | Suggestion: apply to Google's AI Ultra partner form for third-party coding agents
+- [code-yeongyu/oh-my-openagent#17036](https://github.com/code-yeongyu/oh-my-openagent/issues/17036) | 2026-12-17 | 0c |  | task-e2e extension_suppression fails on dev: child extension marker counted 3 times (expec
+- [ComposioHQ/awesome-claude-skills#2572](https://github.com/ComposioHQ/awesome-claude-skills/issues/2572) | 2026-12-14 | 0c |  | Add IndieCRM Pipeline Review skill
+- [ComposioHQ/awesome-claude-skills#2573](https://github.com/ComposioHQ/awesome-claude-skills/issues/2573) | 2026-12-14 | 0c |  | Suggest adding oncall-skills (PE/on-call skills with executable checks)
+- [ComposioHQ/awesome-claude-skills#2574](https://github.com/ComposioHQ/awesome-claude-skills/issues/2574) | 2026-12-14 | 0c |  | Skill submission: codalio-blueprint (Development & Code Tools)
+- [ComposioHQ/awesome-claude-skills#2575](https://github.com/ComposioHQ/awesome-claude-skills/issues/2575) | 2026-12-15 | 1c |  | Live WebMCP search & agent-ready companion for awesome-claude-skills
+- [ComposioHQ/awesome-claude-skills#2576](https://github.com/ComposioHQ/awesome-claude-skills/issues/2576) | 2026-12-15 | 0c |  | Pin package versions in connect installation instructions
+- [ComposioHQ/awesome-claude-skills#2577](https://github.com/ComposioHQ/awesome-claude-skills/issues/2577) | 2026-12-16 | 0c |  | Skill submission: ai-due-diligence-report (Business & Marketing)
+- [ComposioHQ/awesome-claude-skills#2578](https://github.com/ComposioHQ/awesome-claude-skills/issues/2578) | 2026-12-16 | 0c |  | Skill submission: xiaohongshu-content-calendar (Business & Marketing)
+- [ComposioHQ/awesome-claude-skills#2580](https://github.com/ComposioHQ/awesome-claude-skills/issues/2580) | 2026-12-16 | 0c |  | Skill submission: tianya-digital-human-koubo (数字人口播)
+- [ComposioHQ/awesome-claude-skills#2582](https://github.com/ComposioHQ/awesome-claude-skills/issues/2582) | 2026-12-16 | 0c |  | Add skillstats skill
+- [ComposioHQ/awesome-claude-skills#2583](https://github.com/ComposioHQ/awesome-claude-skills/issues/2583) | 2026-12-16 | 0c |  | Skill submission: TinyFish search and fetch skills (Data & Analysis)
+- [ComposioHQ/awesome-claude-skills#2584](https://github.com/ComposioHQ/awesome-claude-skills/issues/2584) | 2026-12-17 | 0c |  | Skill submission: tianya-skill-doctor (技能上架体检器)
+- [ComposioHQ/composio#5838](https://github.com/ComposioHQ/composio/issues/5838) | 2026-12-14 | 0c | docs-toolkit-parity | Deployed toolkit pages disagree with production
+- [crate/crate#20884](https://github.com/crate/crate/issues/20884) | 2026-12-16 | 0c | feature: fdw | Extend filter push down for parquet fdw to more types
+- [crate/crate#20885](https://github.com/crate/crate/issues/20885) | 2026-12-16 | 0c | feature: fdw | Add caching for parquet fdw (for remote options like s3)
+- [dapr/dapr#11320](https://github.com/dapr/dapr/issues/11320) | 2026-12-14 | 0c |  | Bindings: sidecar replaces `traceparent` on input and output bindings
+- [datawhalechina/hello-agents#1099](https://github.com/datawhalechina/hello-agents/issues/1099) | 2026-12-16 | 0c | documentation | [问题/Issue] 章节.4：简短问题描述 / Chapter7.4: 明明是构建自己的agent，结果是继承框架再修改/It's supposed to be about bu
+- [datawhalechina/hello-agents#1101](https://github.com/datawhalechina/hello-agents/issues/1101) | 2026-12-17 | 0c |  | anyio 4.11.0 is affected by CVE-2026-63374
+- [ddalcu/mlx-serve#1801](https://github.com/ddalcu/mlx-serve/issues/1801) | 2026-12-15 | 0c | bug,engine,model-support | Qwen4-35B-A3B UD-Q8_K_XL GGUF fails on both engines (26.12.2 and 26.12.4)
+- [ddalcu/mlx-serve#1824](https://github.com/ddalcu/mlx-serve/issues/1824) | 2026-12-16 | 0c | enhancement,engine,model-support | Support oMLX oQh v2 (Trellis) weights for DeepSeek-V4.1-Flash-1214-oQ2.5h-ngram-mtp
+- [ddalcu/mlx-serve#1842](https://github.com/ddalcu/mlx-serve/issues/1842) | 2026-12-17 | 0c | enhancement,performance | qwen4_exp: SoloSpec self-speculative drafting (and LiteTree / expected-length MTP)
+- [ddalcu/mlx-serve#1845](https://github.com/ddalcu/mlx-serve/issues/1845) | 2026-12-17 | 0c |  | deepseek_v4 (V4-Flash): hot prefix cache always "disabled by scheduler", so no prompt reus
+- [DeusData/codebase-memory-mcp#3403](https://github.com/DeusData/codebase-memory-mcp/issues/3403) | 2026-12-15 | 0c | parsing/quality | SQL: `CREATE PROCEDURE` parses but produces no definition node
+- [dstackai/dstack#4660](https://github.com/dstackai/dstack/issues/4660) | 2026-12-16 | 0c | feature | [Feature]: Include enabled AWS opt-in regions when `regions` is omitted
+- [dyad-sh/dyad#5165](https://github.com/dyad-sh/dyad/issues/5165) | 2026-12-14 | 1c | bug,pro | [bug] Blueprint follow-up message not sent until the next message (Claude Code, Agent mode
+- [dyad-sh/dyad#5171](https://github.com/dyad-sh/dyad/issues/5171) | 2026-12-16 | 0c | feature request | Clarify the scope of autonomous writes in four PR and release workflows
+- [dyad-sh/dyad#5172](https://github.com/dyad-sh/dyad/issues/5172) | 2026-12-16 | 0c | feature request | Feature request: optional Soloknuckle hygiene gate before preview/deploy
+- [Ebony-Vinyl/dsh-our-free-model#1271](https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1271) | 2026-12-14 | 1c |  | win3.1的启动失败
+- [Ebony-Vinyl/dsh-our-free-model#1272](https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1272) | 2026-12-14 | 1c |  | 3.1.0 发布包缺少 setNvidiaAccessReader 导出，导致插件宿主启动失败
+- [Ebony-Vinyl/dsh-our-free-model#1293](https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1293) | 2026-12-15 | 0c |  | Dsh 0.2.2-rc.5 版本频繁报错，插件无法使用
+- [Ebony-Vinyl/dsh-our-free-model#1298](https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1298) | 2026-12-16 | 0c |  | EAC渠道模型的问题
+- [Ebony-Vinyl/dsh-our-free-model#1301](https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1301) | 2026-12-16 | 0c |  | trae上下文用量有时显示1M有时候低于1M
+- [Ebony-Vinyl/dsh-our-free-model#1308](https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1308) | 2026-12-16 | 0c |  | 免费车道被本地锁住
+- [eclipse-theia/theia#18577](https://github.com/eclipse-theia/theia/issues/18577) | 2026-12-16 | 0c |  | [ai-core-ui] AI Configuration view shows the schema `minimum` for an unset number preferen
+- [farion1231/cc-switch#10646](https://github.com/farion1231/cc-switch/issues/10646) | 2026-12-16 | 1c |  | [Feature][Codex] 开机恢复聚合失败时保留上次选择，网络就绪后允许自动重试
+- [farion1231/cc-switch#10652](https://github.com/farion1231/cc-switch/issues/10652) | 2026-12-17 | 1c | bug | [BUG] 同步预设提示词页面问题
+- [farion1231/cc-switch#10653](https://github.com/farion1231/cc-switch/issues/10653) | 2026-12-17 | 1c | bug | codebuddy会话识别不全；codebuddy登录失败
+- [farion1231/cc-switch#10655](https://github.com/farion1231/cc-switch/issues/10655) | 2026-12-17 | 1c |  | [Feature] 「应用」页支持隐藏不用的应用，并只对可见应用自动检查安装状态与更新
+- [farion1231/cc-switch#10665](https://github.com/farion1231/cc-switch/issues/10665) | 2026-12-17 | 1c |  | 深链导入勾选「导入后立即切换」时，切换失败被当成导入失败，重试会产生重复供应商
+- [farion1231/cc-switch#10666](https://github.com/farion1231/cc-switch/issues/10666) | 2026-12-17 | 1c |  | Claude 走本地代理转 OpenAI Chat 或 Gemini Native 时，流中途报错或截断被当成正常结束
+- [farion1231/cc-switch#10667](https://github.com/farion1231/cc-switch/issues/10667) | 2026-12-17 | 1c | bug | [Bug] 4.0.56：上游返回 400 “not available on any active credential” 时未触发故障转移
+- [farion1231/cc-switch#10668](https://github.com/farion1231/cc-switch/issues/10668) | 2026-12-17 | 1c | enhancement | [Feature] 优化「应用」安装弹窗，区分官网、桌面版下载和 CLI 安装入口
+- [farion1231/cc-switch#10669](https://github.com/farion1231/cc-switch/issues/10669) | 2026-12-17 | 0c | enhancement | 为 MCP、Skills、插件、提示词统一增加自定义分类/折叠分组功能
+- [farion1231/cc-switch#10674](https://github.com/farion1231/cc-switch/issues/10674) | 2026-12-17 | 0c | enhancement | 预测使用速度的这个能不能加个开关可以关闭
+- [farion1231/cc-switch#10676](https://github.com/farion1231/cc-switch/issues/10676) | 2026-12-17 | 0c | enhancement | 建议在年底增加一个年度总结报告的功能
+- [flashinfer-ai/flashinfer#10991](https://github.com/flashinfer-ai/flashinfer/issues/10991) | 2026-12-16 | 0c | needs-triage | [Feature] PCIe IPC all-reduce: keep tuned launch configs in the caller's autotune_v2 store
+- [flashinfer-ai/flashinfer#11001](https://github.com/flashinfer-ai/flashinfer/issues/11001) | 2026-12-17 | 0c | bug,needs-triage | Audit license notices for inherited reference and utility code
+- [flashinfer-ai/flashinfer#11003](https://github.com/flashinfer-ai/flashinfer/issues/11003) | 2026-12-17 | 0c | needs-triage | [Bug] SM90 CuTe-DSL per_token_group_quant_8bit corrupts zero groups (eps=0), +inf sign, an
+- [flashinfer-ai/flashinfer#11004](https://github.com/flashinfer-ai/flashinfer/issues/11004) | 2026-12-17 | 0c | needs-triage | [Bug] tinygemm_bf16 crashes in cuTensorMapEncodeTiled on 2-byte-aligned contiguous slices 
+- [garrytan/gstack#5522](https://github.com/garrytan/gstack/issues/5522) | 2026-12-16 | 1c | bug,S3 | agent-prose-bill dogfood test exceeds bun's 5s timeout on checkouts with host-render dirs
+- [garrytan/gstack#5528](https://github.com/garrytan/gstack/issues/5528) | 2026-12-16 | 1c | enhancement,S3 | Criteria-first PRs: carry declared acceptance criteria from /spec into review and evidence
+- [genkit-ai/genkit#7631](https://github.com/genkit-ai/genkit/issues/7631) | 2026-12-14 | 0c | bug,cli | [CLI] Discover and reuse existing telemetry server in CLI and MCP commands
+- [genkit-ai/genkit#7637](https://github.com/genkit-ai/genkit/issues/7637) | 2026-12-15 | 0c |  | [CLI] Format AgentOutput for human-readable agent run output
+- [genkit-ai/genkit#7643](https://github.com/genkit-ai/genkit/issues/7643) | 2026-12-15 | 0c |  | [JS] compat-oai: model-name autocomplete for openAI.responsesModel and Responses API testa
+- [genkit-ai/genkit#7682](https://github.com/genkit-ai/genkit/issues/7682) | 2026-12-16 | 1c |  | [JS] genkitRouter returns 404 when the request path is percent-encoded differently than th
+- [genkit-ai/genkit#7692](https://github.com/genkit-ai/genkit/issues/7692) | 2026-12-16 | 0c |  | feat(genkit-tools/telemetry-server): add opt-in includeFullTraces option to listTraces
+- [Giskard-AI/giskard-oss#3079](https://github.com/Giskard-AI/giskard-oss/issues/3079) | 2026-12-17 | 1c | ready-for-agent | Replace the bundled adversarial generator with eight content-category probes
+- [gogs/gogs#8739](https://github.com/gogs/gogs/issues/8739) | 2026-12-16 | 0c |  | API endpoints needed for CLI clients to replace web-session operations
+- [google/adk-python#8735](https://github.com/google/adk-python/issues/8735) | 2026-12-17 | 1c |  | Few-shot examples block closes with opening EXAMPLES tag instead of closing tag
+- [gpustack/gpustack#7146](https://github.com/gpustack/gpustack/issues/7146) | 2026-12-14 | 0c |  | PD router runtime logs are silently dropped by the Alloy format filter
+- [gpustack/gpustack#7151](https://github.com/gpustack/gpustack/issues/7151) | 2026-12-14 | 0c |  | Add MLU runner backend in GPUStack
+- [gpustack/gpustack#7169](https://github.com/gpustack/gpustack/issues/7169) | 2026-12-15 | 1c |  | [v2.3.2] Inference Backend Updates
+- [gpustack/gpustack#7192](https://github.com/gpustack/gpustack/issues/7192) | 2026-12-16 | 0c |  | Gateway OOMKill is invisible in-product: no log, UI, or alert signal
+- [gpustack/gpustack#7195](https://github.com/gpustack/gpustack/issues/7195) | 2026-12-16 | 0c |  | Worker image lookup fails when a model uses the default vLLM backend
+- [gpustack/gpustack#7232](https://github.com/gpustack/gpustack/issues/7232) | 2026-12-17 | 0c |  | Which routes reference the specified model deployment or provider?
+- [gpustack/gpustack#7233](https://github.com/gpustack/gpustack/issues/7233) | 2026-12-17 | 0c |  | [v2.3.2] catalog updates
+- [gpustack/gpustack#7237](https://github.com/gpustack/gpustack/issues/7237) | 2026-12-17 | 0c |  | Request traces are missing for fallback model requests when the primary target reaches its
+- [gpustack/gpustack#7238](https://github.com/gpustack/gpustack/issues/7238) | 2026-12-17 | 0c |  | Playground defaults max_tokens to half the context window, exceeding output limits for pro
+- [gpustack/gpustack#7239](https://github.com/gpustack/gpustack/issues/7239) | 2026-12-17 | 0c |  | Publish a versioned offline API reference in Open Knowledge Format (OKF)
+- [gpustack/gpustack#7240](https://github.com/gpustack/gpustack/issues/7240) | 2026-12-17 | 0c |  | Model route temporarily ignores max_running_requests after recreation with the same name o
+- [headroomlabs-ai/headroom#5317](https://github.com/headroomlabs-ai/headroom/issues/5317) | 2026-12-16 | 0c |  | Request turn hooks can't see tool_choice; forcing a deferred function makes an invalid req
+- [headroomlabs-ai/headroom#5328](https://github.com/headroomlabs-ai/headroom/issues/5328) | 2026-12-17 | 0c |  | config: make HEADROOM_STATELESS and HEADROOM_BEACON aliases of HEADROOM_STATE and HEADROOM
+- [headroomlabs-ai/headroom#5329](https://github.com/headroomlabs-ai/headroom/issues/5329) | 2026-12-17 | 1c |  | Codex wire debug writes request frames to disk in stateless mode
+- [herdrdev/herdr#6457](https://github.com/herdrdev/herdr/issues/6457) | 2026-12-15 | 0c | p2,install-update,triaged | Cargo installation reports four yanked dependencies
+- [herdrdev/herdr#6466](https://github.com/herdrdev/herdr/issues/6466) | 2026-12-16 | 0c | bug,p2,linux,remote,sessions,triaged | Launch fails with errno 95 on Aliyun CPFS home; named sessions ignore HERDR_SOCKET_PATH
+- [herdrdev/herdr#6470](https://github.com/herdrdev/herdr/issues/6470) | 2026-12-16 | 0c | p2,linux,input,plugins,triaged | Mouse drag-selection in agy (Antigravity CLI) pane immediately drops, breaking herdr-annot
+- [herdrdev/herdr#6477](https://github.com/herdrdev/herdr/issues/6477) | 2026-12-17 | 0c | p2,linux,sessions,integrations,triaged | Claude Code: resume under a different account forks to a new session id, but the pane keep
+- [hindsightai/hindsight#7542](https://github.com/hindsightai/hindsight/issues/7542) | 2026-12-14 | 0c | core | 1.3.2: #7409 lets the expand_observations scored join plan as a nested loop at default ran
+- [hindsightai/hindsight#7545](https://github.com/hindsightai/hindsight/issues/7545) | 2026-12-14 | 0c | core | Mental-model refresh overwrites a good document with a "no information" answer; `answer_fo
+- [hindsightai/hindsight#7546](https://github.com/hindsightai/hindsight/issues/7546) | 2026-12-15 | 0c | core | Consolidation: subset and superset scope groups run concurrently and overwrite each other'
+- [hindsightai/hindsight#7548](https://github.com/hindsightai/hindsight/issues/7548) | 2026-12-15 | 0c | core | Flaky: test_recall_with_prune_and_dedup_on_a_cross_encoder_returns_the_same (tie order dif
+- [hindsightai/hindsight#7552](https://github.com/hindsightai/hindsight/issues/7552) | 2026-12-15 | 0c | core | Flaky test: test_each_bank_has_its_own_vector_index_that_its_search_uses (cache lookup fai
+- [hindsightai/hindsight#7561](https://github.com/hindsightai/hindsight/issues/7561) | 2026-12-15 | 0c | core | Flaky core LLM test: test_a_later_cleanup_does_not_replace_a_decision
+- [hindsightai/hindsight#7575](https://github.com/hindsightai/hindsight/issues/7575) | 2026-12-15 | 0c | core | Flaky: test_real_llm_retain_and_consolidation_traced fails on one provider 503
+- [hindsightai/hindsight#7578](https://github.com/hindsightai/hindsight/issues/7578) | 2026-12-15 | 0c | core | Flaky: test_trickling_upstream_times_out_on_the_wall_clock[openai-responses] gets a Connec
+- [hindsightai/hindsight#7580](https://github.com/hindsightai/hindsight/issues/7580) | 2026-12-15 | 0c | core | CI: test-typescript-client fails when the LLM provider returns 429 (capacity busy)
+- [hindsightai/hindsight#7581](https://github.com/hindsightai/hindsight/issues/7581) | 2026-12-15 | 0c | core | Flaky core LLM test: test_a_change_that_follows_the_memory_does_not_apply
+- [hindsightai/hindsight#7582](https://github.com/hindsightai/hindsight/issues/7582) | 2026-12-15 | 1c | core | Consolidation: pending count capped at 100k is logged unmarked — a 206k backlog printed 'F
+- [hindsightai/hindsight#7585](https://github.com/hindsightai/hindsight/issues/7585) | 2026-12-16 | 0c | core | Embedded PostgreSQL fails to start after Mac reboot: zero-byte replorigin_checkpoint
+- [hindsightai/hindsight#7588](https://github.com/hindsightai/hindsight/issues/7588) | 2026-12-16 | 0c | integration:coding-agents | coding-agents: support a pre-send role allowlist for Codex AutoRetain
+- [hindsightai/hindsight#7589](https://github.com/hindsightai/hindsight/issues/7589) | 2026-12-16 | 0c | integration:coding-agents | coding-agents 0.9.1: gaps after async failures despite recovery replace on a long Codex se
+- [hindsightai/hindsight#7591](https://github.com/hindsightai/hindsight/issues/7591) | 2026-12-16 | 0c | core | Default to Python 3.14 in Docker, development and CI while retaining 3.11 support
+- [hindsightai/hindsight#7595](https://github.com/hindsightai/hindsight/issues/7595) | 2026-12-16 | 0c | integration:hermes | hermes plugin: raise hindsight-embed/hindsight-client floor to >=1.3.2 — env rebuilds keep
+- [hindsightai/hindsight#7596](https://github.com/hindsightai/hindsight/issues/7596) | 2026-12-16 | 0c | core | Split-synthesis map call loops on whole bullets at temperature 0 (outside Ollama's 64-toke
+- [hindsightai/hindsight#7597](https://github.com/hindsightai/hindsight/issues/7597) | 2026-12-17 | 0c | integration:coding-agents | Coding agents: add Git remote owner, full name, and URL to config templates
+- [hindsightai/hindsight#7599](https://github.com/hindsightai/hindsight/issues/7599) | 2026-12-17 | 0c | core | Secure defaults: opt-in authentication and loopback-by-default listening for API and embed
+- [hindsightai/hindsight#7600](https://github.com/hindsightai/hindsight/issues/7600) | 2026-12-17 | 0c | core | CI: pin third-party GitHub Actions to commit SHAs (release pipeline uses @main / mutable t
+- [hindsightai/hindsight#7601](https://github.com/hindsightai/hindsight/issues/7601) | 2026-12-17 | 0c | core | Unify ILIKE wildcard escaping for user-supplied search input
+- [HKUDS/LightRAG#5253](https://github.com/HKUDS/LightRAG/issues/5253) | 2026-12-15 | 0c |  | [Feature Request]: lightrag-graph-stats — streaming health and analytics report for a work
+- [HKUDS/LightRAG#5279](https://github.com/HKUDS/LightRAG/issues/5279) | 2026-12-15 | 0c |  | [Feature Request]: Opt-in MMR (Maximal Marginal Relevance) chunk selection to stop near-du
+- [HKUDS/LightRAG#5280](https://github.com/HKUDS/LightRAG/issues/5280) | 2026-12-15 | 0c |  | [Feature Request]: Storage-aware readiness probe (GET /health/ready) backed by a per-backe
+- [HKUDS/LightRAG#5282](https://github.com/HKUDS/LightRAG/issues/5282) | 2026-12-16 | 0c |  | [Feature Request]: Webhook notifications when a document finishes processing (signed, retr
+- [HKUDS/LightRAG#5284](https://github.com/HKUDS/LightRAG/issues/5284) | 2026-12-16 | 0c |  | [Feature Request]: Inspect a document's chunks and what each one extracted (GET /documents
+- [HKUDS/LightRAG#5288](https://github.com/HKUDS/LightRAG/issues/5288) | 2026-12-16 | 0c |  | [Feature Request]: Estimate indexing cost before inserting (aestimate_insert + POST /docum
+- [HKUDS/LightRAG#5296](https://github.com/HKUDS/LightRAG/issues/5296) | 2026-12-16 | 0c |  | [Feature Request]: Qdrant vector quantization (scalar / binary), on-disk vectors and searc
+- [HKUDS/LightRAG#5333](https://github.com/HKUDS/LightRAG/issues/5333) | 2026-12-17 | 0c |  | [Feature Request]: Batch evaluation of where labeled evidence drops out of retrieval
+- [HKUDS/LightRAG#5339](https://github.com/HKUDS/LightRAG/issues/5339) | 2026-12-17 | 0c | bug,triage | [Bug]: Offline retrieval check misses single-character CJK queries inside continuous text
+- [HKUDS/LightRAG#5342](https://github.com/HKUDS/LightRAG/issues/5342) | 2026-12-17 | 0c |  | normalize_engine_params silently overwrites alias/canonical duplicates and turns language=
+- [HKUDS/nanobot#7357](https://github.com/HKUDS/nanobot/issues/7357) | 2026-12-15 | 0c |  | Telegram streaming drops the rest of a long reply when the final edit returns "Message is 
+- [HKUDS/nanobot#7358](https://github.com/HKUDS/nanobot/issues/7358) | 2026-12-15 | 1c |  | Tool result is dropped when a provider reuses a tool call ID in a later response of the sa
+- [HKUDS/nanobot#7359](https://github.com/HKUDS/nanobot/issues/7359) | 2026-12-15 | 0c |  | Matrix: attachment-only delivery is recorded as sent when the room rejects the file event
+- [HKUDS/nanobot#7361](https://github.com/HKUDS/nanobot/issues/7361) | 2026-12-15 | 0c |  | Pin clawhub package version and recommend review before running npx installer
+- [HKUDS/nanobot#7362](https://github.com/HKUDS/nanobot/issues/7362) | 2026-12-15 | 0c |  | Feature: pin external web apps beside the chat in WebUI
+- [HKUDS/nanobot#7372](https://github.com/HKUDS/nanobot/issues/7372) | 2026-12-16 | 0c |  | Feishu: two attachments with the same file name in one rich-text post are saved to one pat
+- [HKUDS/nanobot#7373](https://github.com/HKUDS/nanobot/issues/7373) | 2026-12-16 | 0c |  | QQ: overlapping downloads of two attachments with the same name share one `.part` file; th
+- [HKUDS/nanobot#7374](https://github.com/HKUDS/nanobot/issues/7374) | 2026-12-16 | 0c |  | WeCom: a later inbound file with the same name overwrites an earlier one, so both messages
+- [HKUDS/nanobot#7375](https://github.com/HKUDS/nanobot/issues/7375) | 2026-12-16 | 0c |  | Email: if the first MOVE in a post-action batch fails, the other messages in the batch are
+- [HKUDS/nanobot#7376](https://github.com/HKUDS/nanobot/issues/7376) | 2026-12-16 | 0c |  | Email: setup check says the channel can be enabled when `postAction` is "move" but `postAc
+- [HKUDS/nanobot#7377](https://github.com/HKUDS/nanobot/issues/7377) | 2026-12-16 | 0c |  | Local triggers: a claimed delivery that never started is marked failed after repeated gate
+- [HKUDS/nanobot#7378](https://github.com/HKUDS/nanobot/issues/7378) | 2026-12-16 | 0c |  | Matrix: channel status stays "running" after the password login fails at startup
+- [HKUDS/nanobot#7379](https://github.com/HKUDS/nanobot/issues/7379) | 2026-12-16 | 0c |  | Mattermost: the first `@bot /trigger ...` in a thread with earlier replies is treated as c
+- [HKUDS/nanobot#7380](https://github.com/HKUDS/nanobot/issues/7380) | 2026-12-16 | 1c |  | config.json saved as UTF-8 with BOM is rejected: "Unexpected UTF-8 BOM"
+- [HKUDS/nanobot#7389](https://github.com/HKUDS/nanobot/issues/7389) | 2026-12-16 | 0c |  | Feature: SQLite WAL Kanban board, async full-MCP worker dispatcher, and WebUI tab
+- [HKUDS/nanobot#7396](https://github.com/HKUDS/nanobot/issues/7396) | 2026-12-17 | 1c | bug | list_dir reports a non-empty directory as empty when its only file is named build or dist
+- [HKUDS/nanobot#7398](https://github.com/HKUDS/nanobot/issues/7398) | 2026-12-17 | 0c | enhancement | Preserve every returned filename when the user explicitly asks for a complete listing
+- [HKUDS/nanobot#7402](https://github.com/HKUDS/nanobot/issues/7402) | 2026-12-17 | 0c | enhancement | Add an optional “No tools called this turn” indicator to final chat replies
+- [HKUDS/nanobot#7404](https://github.com/HKUDS/nanobot/issues/7404) | 2026-12-17 | 0c |  | [Feature Request] Support native QQ C2C streaming replies via stream_messages
+- [HKUDS/nanobot#7419](https://github.com/HKUDS/nanobot/issues/7419) | 2026-12-17 | 0c |  | feat(providers): consider adding IteraCompute as a built-in OpenAI-compatible gateway
+- [HKUDS/nanobot#7422](https://github.com/HKUDS/nanobot/issues/7422) | 2026-12-17 | 0c | bug | MCP tool_search misses parameter names and descriptions inside then/else
+- [huggingface/smolagents#3491](https://github.com/huggingface/smolagents/issues/3491) | 2026-12-17 | 0c |  | CodeAgent loses code_block_tags and instructions in to_dict/from_dict round trip
+- [Human-Agent-Society/reef#2145](https://github.com/Human-Agent-Society/reef/issues/2145) | 2026-12-14 | 0c | area: core,performance,status: needs-triage | [Performance] Run each work-queue operation in one statement, on a counter per queue
+- [Human-Agent-Society/reef#2146](https://github.com/Human-Agent-Society/reef/issues/2146) | 2026-12-14 | 0c | area: core,performance,status: needs-triage | [Performance] Wake queue workers by notification instead of fixed polls
+- [Human-Agent-Society/reef#2147](https://github.com/Human-Agent-Society/reef/issues/2147) | 2026-12-14 | 0c | area: training,performance,status: needs-triage | [Performance] Keep the token IDs and log-probs that serving already gets from the engine
+- [Human-Agent-Society/reef#2148](https://github.com/Human-Agent-Society/reef/issues/2148) | 2026-12-14 | 0c | area: service,performance,status: needs-triage | [Performance] Publish an adapter without pausing every scenario on its base model
+- [Human-Agent-Society/reef#2149](https://github.com/Human-Agent-Society/reef/issues/2149) | 2026-12-14 | 0c | enhancement,area: versioning,status: needs-triage | [Feature] Serve several adapter versions on one engine, for candidates and traffic splits
+- [Human-Agent-Society/reef#2150](https://github.com/Human-Agent-Society/reef/issues/2150) | 2026-12-14 | 0c | area: service,performance,status: needs-triage | [Performance] Shorten full-weight activation: upload before the pause and reuse engine sta
+- [Human-Agent-Society/reef#2151](https://github.com/Human-Agent-Society/reef/issues/2151) | 2026-12-14 | 0c | area: service,performance,status: needs-triage | [Performance] Reduce the per-call work of the inference proxy on its event loop
+- [Human-Agent-Society/reef#2153](https://github.com/Human-Agent-Society/reef/issues/2153) | 2026-12-14 | 1c | area: service,performance,status: needs-triage | [Performance] Await Tinker sampling instead of holding a pool thread for each generation
+- [Human-Agent-Society/reef#2154](https://github.com/Human-Agent-Society/reef/issues/2154) | 2026-12-14 | 0c | area: harness,performance,status: needs-triage | [Performance] Replace the exec-and-upload bridge for a sandbox agent's model calls
+- [Human-Agent-Society/reef#2155](https://github.com/Human-Agent-Society/reef/issues/2155) | 2026-12-14 | 0c | area: training,performance,status: needs-triage | [Performance] Give a Slime Harbor rollout step a deadline for slow episodes
+- [Human-Agent-Society/reef#2156](https://github.com/Human-Agent-Society/reef/issues/2156) | 2026-12-14 | 0c | area: core,performance,status: needs-triage | [Performance] Keep work-item reads independent of retained history and payload size
+- [Human-Agent-Society/reef#2157](https://github.com/Human-Agent-Society/reef/issues/2157) | 2026-12-14 | 1c | area: core,performance,status: needs-triage | [Performance] Resolve report references and metadata reads without loading record content
+- [Human-Agent-Society/reef#2158](https://github.com/Human-Agent-Society/reef/issues/2158) | 2026-12-14 | 1c | area: training,performance,status: needs-triage | [Performance] Read consumed record IDs by cursor, not the whole set on each cycle
+- [Human-Agent-Society/reef#2159](https://github.com/Human-Agent-Society/reef/issues/2159) | 2026-12-14 | 0c | area: training,performance,status: needs-triage | [Performance] Pass samples by reference and stop holding sample content in control
+- [Human-Agent-Society/reef#2160](https://github.com/Human-Agent-Society/reef/issues/2160) | 2026-12-14 | 0c | area: artifacts,performance,status: needs-triage | [Performance] Copy only the new artifact after a commit
+- [Human-Agent-Society/reef#2161](https://github.com/Human-Agent-Society/reef/issues/2161) | 2026-12-14 | 0c | area: versioning,performance,status: needs-triage | [Performance] Supersede older automatic evaluations and end an evaluation once its result 
+- [Human-Agent-Society/reef#2162](https://github.com/Human-Agent-Society/reef/issues/2162) | 2026-12-14 | 0c | area: service,performance,status: needs-triage | [Performance] Answer evaluation read routes without loading every rollout or trajectory
+- [Human-Agent-Society/reef#2164](https://github.com/Human-Agent-Society/reef/issues/2164) | 2026-12-14 | 0c | bug,area: harness,status: needs-triage | [Bug] A refused sandbox create ends a harness run as failed, with no retry
+- [Human-Agent-Society/reef#2165](https://github.com/Human-Agent-Society/reef/issues/2165) | 2026-12-14 | 0c | bug,area: harness,status: needs-triage | [Bug] Trial sandboxes of a stopped service keep running until their lifetime ends
+- [Human-Agent-Society/reef#2168](https://github.com/Human-Agent-Society/reef/issues/2168) | 2026-12-14 | 0c | bug,area: versioning,status: needs-triage | [Bug] A candidate that passed its evaluation can stay inactive
+- [Human-Agent-Society/reef#2169](https://github.com/Human-Agent-Society/reef/issues/2169) | 2026-12-14 | 0c | area: core,type: task,status: needs-triage | [Task] Declare each message field once and derive its JSON codec
+- [Human-Agent-Society/reef#2171](https://github.com/Human-Agent-Society/reef/issues/2171) | 2026-12-14 | 0c | area: core,type: task,status: needs-triage | [Task] Move service assembly out of Dispatcher
+- [Human-Agent-Society/reef#2173](https://github.com/Human-Agent-Society/reef/issues/2173) | 2026-12-14 | 0c | area: core,type: task,status: needs-triage | [Task] Split the largest modules and functions along their seams
+- [Human-Agent-Society/reef#2174](https://github.com/Human-Agent-Society/reef/issues/2174) | 2026-12-14 | 0c | area: harness,type: task,status: needs-triage | [Task] Run rollouts through one async scheduler and one sandbox provider client
+- [Human-Agent-Society/reef#2208](https://github.com/Human-Agent-Society/reef/issues/2208) | 2026-12-17 | 0c | enhancement,RFC,status: needs-triage | [RFC] Give named recipes a shared reef.protocol.recipe call interface
+- [hypit-ai/hypit#727](https://github.com/hypit-ai/hypit/issues/727) | 2026-12-15 | 0c |  | Reference videos from Douyin / Xiaohongshu / Bilibili
+- [incoai/splash#1264](https://github.com/incoai/splash/issues/1264) | 2026-12-16 | 0c |  | Qwen4 oQh v2 decode on an M3 Max (Apple9) is ~35% slower than oQe at the same level
+- [incoai/splash#1299](https://github.com/incoai/splash/issues/1299) | 2026-12-17 | 0c |  | Any plans for SoloSpec support for Qwen3.8 27b?
+- [infiniflow/infinity#3669](https://github.com/infiniflow/infinity/issues/3669) | 2026-12-17 | 0c |  | [Bug]: KNN search with a filter on `_row_id` aborts the whole server (v0.7.5): "Invalid co
+- [infiniflow/ragflow#23760](https://github.com/infiniflow/ragflow/issues/23760) | 2026-12-17 | 0c |  | [Bug]: term.freq (df dictionary) has never shipped — idf2 term weights silently collapse t
+- [instructor-ai/instructor#3250](https://github.com/instructor-ai/instructor/issues/3250) | 2026-12-17 | 0c |  | CitationMixin duplicates and reorders quotes with multiple context chunks
+- [JuliusBrussee/caveman#1685](https://github.com/JuliusBrussee/caveman/issues/1685) | 2026-12-14 | 0c | bug | Claude Code subagent: proxy rewrites (incl. `toolschema-annotation-strip`) bust the prompt
+- [JuliusBrussee/caveman#1688](https://github.com/JuliusBrussee/caveman/issues/1688) | 2026-12-15 | 0c | bug | Not caveman
+- [JuliusBrussee/caveman#1706](https://github.com/JuliusBrussee/caveman/issues/1706) | 2026-12-17 | 0c |  | middleware-python nightly canary is failing
+- [jundot/omlx#6456](https://github.com/jundot/omlx/issues/6456) | 2026-12-15 | 0c |  | SSD prefix cache is lost when switching between a model and its LoRA adapter profile (vari
+- [jundot/omlx#6472](https://github.com/jundot/omlx/issues/6472) | 2026-12-15 | 0c |  | Integrations > Splash defunct
+- [jundot/omlx#6476](https://github.com/jundot/omlx/issues/6476) | 2026-12-15 | 0c |  | [Feature] Input-side special-token escaping for simplified-template Qwen4 builds (compleme
+- [jundot/omlx#6478](https://github.com/jundot/omlx/issues/6478) | 2026-12-15 | 0c |  | Qwen4 (qwen4_moe): json_schema response_format is enforced inside the open <think> block, 
+- [jundot/omlx#6550](https://github.com/jundot/omlx/issues/6550) | 2026-12-17 | 0c |  | KeyError: 7 in _qwen3_5_left_padded_attention during 4x/8x concurrency on Qwen4-35B-A3B
+- [jundot/omlx#6551](https://github.com/jundot/omlx/issues/6551) | 2026-12-17 | 1c |  | Severe slowdown (~4 tok/s) ; only a full reboot recovers (workaround under test)
+- [keploy/keploy#5650](https://github.com/keploy/keploy/issues/5650) | 2026-12-15 | 1c |  | learn: propagate declared-minted MongoDB insert _id values into subsequent queries
+- [keploy/keploy#5672](https://github.com/keploy/keploy/issues/5672) | 2026-12-17 | 0c |  | YAML SSE bodies grow on every decode/encode round trip
+- [koala73/worldmonitor#12530](https://github.com/koala73/worldmonitor/issues/12530) | 2026-12-14 | 0c | area: API,P1,epic | epic(api): Deliver a map-ready EU public safety incident feed, starting with France
+- [koala73/worldmonitor#12540](https://github.com/koala73/worldmonitor/issues/12540) | 2026-12-14 | 0c | enhancement,area: API,P1 | feat(api): Deliver signed incident webhooks and a working developer map integration
+- [koala73/worldmonitor#12543](https://github.com/koala73/worldmonitor/issues/12543) | 2026-12-14 | 1c | enhancement,area: API,P1 | test(api): Validate the France pilot and roll out public safety coverage across the EU
+- [koala73/worldmonitor#12620](https://github.com/koala73/worldmonitor/issues/12620) | 2026-12-17 | 0c |  | seo: #12576 retitled Fear & Greed inside a frozen experiment, on the first day of its read
+- [koala73/worldmonitor#12635](https://github.com/koala73/worldmonitor/issues/12635) | 2026-12-17 | 0c | bug | Saudi Civil Defense early-warning posts are labelled info and produce no alert
+- [lancedb/lancedb#6100](https://github.com/lancedb/lancedb/issues/6100) | 2026-12-17 | 0c |  | bug(python): max_retries=0 replaces the original embedding error with a generic Exception
+- [langchain-ai/langgraph#10212](https://github.com/langchain-ai/langgraph/issues/10212) | 2026-12-17 | 0c | external | InMemoryStore keeps stale embeddings when overwriting an item with index=False
+- [langfuse/langfuse#22334](https://github.com/langfuse/langfuse/issues/22334) | 2026-12-17 | 0c | bug,feat-api,feat-skill-management | Skill version accepts conflicting file paths like a.md and a.md/b.md
+- [langgenius/dify#48724](https://github.com/langgenius/dify/issues/48724) | 2026-12-17 | 0c |  | [Feature Request] Let published Agent Apps opt in to upgrading existing conversations on t
+- [langroid/langroid#1305](https://github.com/langroid/langroid/issues/1305) | 2026-12-16 | 0c |  | Async: with `allow_multiple_tools=False`, parallel OpenAI tool-calls are left unanswered (
+- [langwatch/langwatch#10600](https://github.com/langwatch/langwatch/issues/10600) | 2026-12-14 | 0c |  | LWQL: floor evaluations, simulations and coding_sessions on every run and delete release_l
+- [langwatch/langwatch#10623](https://github.com/langwatch/langwatch/issues/10623) | 2026-12-15 | 0c |  | Workbench: a late first save of a dataset row erases a newer edit
+- [langwatch/langwatch#10626](https://github.com/langwatch/langwatch/issues/10626) | 2026-12-15 | 0c |  | Experiments list: search and filter on the server, and read only the page asked for
+- [langwatch/langwatch#10627](https://github.com/langwatch/langwatch/issues/10627) | 2026-12-15 | 0c |  | Repair stale LangWatchQL view definitions after missed reconciliation
+- [langwatch/langwatch#10630](https://github.com/langwatch/langwatch/issues/10630) | 2026-12-15 | 0c |  | Datasets: the edit drawer's loaded values can overwrite what was just typed (flaky test)
+- [langwatch/langwatch#10632](https://github.com/langwatch/langwatch/issues/10632) | 2026-12-15 | 0c |  | apps/ui: the test suite fails at random with "The child can not be found in the parent"
+- [langwatch/langwatch#10637](https://github.com/langwatch/langwatch/issues/10637) | 2026-12-15 | 0c |  | Expose Agent Testing in the Personal Workspace sidebar for eligible owners
+- [lemonade-sdk/lemonade#4503](https://github.com/lemonade-sdk/lemonade/issues/4503) | 2026-12-14 | 0c | bug,web ui,app,wg::gui-app | Lemonade Server Web App - Update model search filter to include Halogen and Gufo
+- [lemonade-sdk/lemonade#4509](https://github.com/lemonade-sdk/lemonade/issues/4509) | 2026-12-15 | 0c | bug,engine::sd,area::api,wg::platform-core | sd-cpp video recipe does not pass `audio_vae` checkpoint to sd-server — MiniMax-H3 renders
+- [lemonade-sdk/lemonade#4523](https://github.com/lemonade-sdk/lemonade/issues/4523) | 2026-12-17 | 0c | bug,area::api,runtime::vulkan,wg::platform-core | bug(linux): /api/v1/system-stats primary_gpu_id and lemonade bench vram_peak_gb select car
+- [lemonade-sdk/lemonade#4524](https://github.com/lemonade-sdk/lemonade/issues/4524) | 2026-12-17 | 0c | bug,engine::llamacpp,area::api,runtime::vulkan,wg::platform-core | [Bug] `strata` v0.2.13 pin + `store_builder.cpp:116` hides 27/27 Strata models on 16 GB di
+- [LibreChat-AI/LibreChat#20259](https://github.com/LibreChat-AI/LibreChat/issues/20259) | 2026-12-15 | 0c | 🐛 bug | [Bug]: SharePoint picker returns 403 when the Entra token carries extra scopes (exact scp 
+- [LibreChat-AI/LibreChat#20342](https://github.com/LibreChat-AI/LibreChat/issues/20342) | 2026-12-15 | 0c | ✨ enhancement | [Enhancement]: Let admins set the default for "Show chat beside the sidebar on mobile"
+- [LibreChat-AI/LibreChat#20423](https://github.com/LibreChat-AI/LibreChat/issues/20423) | 2026-12-16 | 0c | 🐛 bug | v0.8.9 on Amazon DocumentDB: conversations not saved (error 303) — recommended readPrefere
+- [LibreChat-AI/LibreChat#20428](https://github.com/LibreChat-AI/LibreChat/issues/20428) | 2026-12-16 | 0c | 🐛 bug | [Bug]: New chat stays on Stop when a late steer becomes a separate follow-up
+- [LibreChat-AI/LibreChat#20429](https://github.com/LibreChat-AI/LibreChat/issues/20429) | 2026-12-16 | 0c | 🐛 bug | [Bug]: Queued MCP calls using on-behalf-of (OBO) authentication can report an expired sign
+- [LibreChat-AI/LibreChat#20431](https://github.com/LibreChat-AI/LibreChat/issues/20431) | 2026-12-16 | 0c | 🐛 bug | [Bug]: Completed queued prompt still says “Starting as the next turn” after returning to a
+- [LibreChat-AI/LibreChat#20464](https://github.com/LibreChat-AI/LibreChat/issues/20464) | 2026-12-17 | 0c |  | Query params with numeric or boolean-looking string values are silently dropped
+- [linkedin/Liger-Kernel#1865](https://github.com/linkedin/Liger-Kernel/issues/1865) | 2026-12-17 | 0c |  | [Bug] liger_kernel.functional.kl_div crashes under auto backend on SM90+ for odd-width fp1
+- [linkedin/Liger-Kernel#1866](https://github.com/linkedin/Liger-Kernel/issues/1866) | 2026-12-17 | 0c |  | [Bug] LigerLayerNorm crashes under SM90+ auto backend on transposed 3D inputs ([T, B, H].t
+- [linkedin/Liger-Kernel#1867](https://github.com/linkedin/Liger-Kernel/issues/1867) | 2026-12-17 | 0c |  | [Bug] LigerFusedAddRMSNorm, liger_swiglu, and liger_geglu read out of bounds on singleton-
+- [linkedin/Liger-Kernel#1868](https://github.com/linkedin/Liger-Kernel/issues/1868) | 2026-12-17 | 0c |  | [Bug] LigerCrossEntropyLoss CuTe-DSL backend mutates saved tensor in place when grad_outpu
+- [liyupi/ai-guide#104](https://github.com/liyupi/ai-guide/issues/104) | 2026-12-15 | 0c |  | 推荐收录开源 AI 科研工具：TheoremOS — 西湖大学开源的人机协同 Lean 4 数学证明工作台与 Agent 框架
+- [liyupi/ai-guide#105](https://github.com/liyupi/ai-guide/issues/105) | 2026-12-15 | 1c |  | 提交网站：vivyTV
+- [liyupi/ai-guide#106](https://github.com/liyupi/ai-guide/issues/106) | 2026-12-15 | 0c |  | 推荐收录开源 MCP Server 与 AI 工具：SeedTopic（免费实时品牌 Reddit 诊断 + 纯 Python 零依赖 MCP Server v0.1.0）
+- [liyupi/ai-guide#107](https://github.com/liyupi/ai-guide/issues/107) | 2026-12-16 | 0c |  | 请教：开源 AI 报错排查手册和四个前端工具适合放在哪个板块？
+- [liyupi/code-nav#62](https://github.com/liyupi/code-nav/issues/62) | 2026-12-15 | 0c |  | 提交网站：vivyTV
+- [meilisearch/meilisearch#6797](https://github.com/meilisearch/meilisearch/issues/6797) | 2026-12-14 | 1c | security,bug | Search rule filters are not applied on foreign indexes
+- [MemPalace/mempalace#3168](https://github.com/MemPalace/mempalace/issues/3168) | 2026-12-15 | 1c |  | Proposal: Add optional metadata_filter to search_memories() and build_where_filter()
+- [MemPalace/mempalace#3169](https://github.com/MemPalace/mempalace/issues/3169) | 2026-12-15 | 0c |  | Proposal: Public lock-registration / coordination hook for mempalace.backends._inproc_sqli
+- [MemPalace/mempalace#3172](https://github.com/MemPalace/mempalace/issues/3172) | 2026-12-15 | 0c |  | MCP writer lease held for server lifetime blocks CLI mine + add_drawer deadlocks in chroma
+- [microsoft/agent-framework#10798](https://github.com/microsoft/agent-framework/issues/10798) | 2026-12-17 | 0c |  | [Bug]: Long lowercase session IDs bypass the storage segment length limit and exceed filen
+- [Mintplex-Labs/anything-llm#7680](https://github.com/Mintplex-Labs/anything-llm/issues/7680) | 2026-12-15 | 0c | enhancement,core-team-only,feature request | [MAJOR]: Cache-friendly prompts (context optimization tracking)
+- [mnfst/llm-gateway#3239](https://github.com/mnfst/llm-gateway/issues/3239) | 2026-12-15 | 0c |  | Restrict models to those explicitly listed in harness
+- [modelcontextprotocol/typescript-sdk#3347](https://github.com/modelcontextprotocol/typescript-sdk/issues/3347) | 2026-12-17 | 0c |  | Host/Origin validation rejects trailing-dot hostnames like localhost.
+- [mouredev/Hello-Python#2651](https://github.com/mouredev/Hello-Python/issues/2651) | 2026-12-16 | 0c |  | 网络赌博平台被黑，玩家赢钱后平台竟然不给提款怎么办？
+- [mudler/LocalAI#13944](https://github.com/mudler/LocalAI/issues/13944) | 2026-12-16 | 0c | enhancement,area/llama.cpp | MoE streaming: cold-decode measurement rig
+- [mudler/LocalAI#13945](https://github.com/mudler/LocalAI/issues/13945) | 2026-12-16 | 0c | enhancement,area/llama.cpp | MoE streaming: upload each expert as its read finishes in decode
+- [mudler/LocalAI#13946](https://github.com/mudler/LocalAI/issues/13946) | 2026-12-16 | 0c | enhancement,area/llama.cpp | MoE streaming: fused next-layer router predictor
+- [mudler/LocalAI#13947](https://github.com/mudler/LocalAI/issues/13947) | 2026-12-16 | 0c | enhancement,area/llama.cpp | MoE streaming: priority I/O coordinator for decode
+- [mw00/project-maya#1781](https://github.com/mw00/project-maya/issues/1781) | 2026-12-16 | 0c |  | Speed report: DeepSeek-V4.1-Flash-1214 Maya-XS on 2x Quadro RTX 5000 + Quadro P4000 helper
+- [mw00/project-maya#1788](https://github.com/mw00/project-maya/issues/1788) | 2026-12-16 | 0c | bug | DeepSeek 1214 HIP array element access error
+- [mw00/project-maya#1790](https://github.com/mw00/project-maya/issues/1790) | 2026-12-16 | 0c | enhancement | Deepseek-V4.1-Flash-1214 - orcarouter support?
+- [mw00/project-maya#1791](https://github.com/mw00/project-maya/issues/1791) | 2026-12-16 | 0c |  | Speed report: DeepSeek-V4.1-Flash-1017 Maya-XS on RTX 3090 + RTX 3060 helper, v1.2.19: pre
+- [mw00/project-maya#1796](https://github.com/mw00/project-maya/issues/1796) | 2026-12-17 | 0c | enhancement | Feature request: `--kv k8v4` for the Qwen4 engine (like GLM/MiniMax)
+- [mw00/project-maya#1797](https://github.com/mw00/project-maya/issues/1797) | 2026-12-17 | 0c |  | GLM-5.3-Flash, --parallel 2 on 4x V100 (Linux): two conversations at once decode ~6 tok/s 
+- [Nerogar/OneTrainer#1827](https://github.com/Nerogar/OneTrainer/issues/1827) | 2026-12-16 | 0c |  | UI freezes on every tab switch when fsync is slow
+- [netdata/netdata#25525](https://github.com/netdata/netdata/issues/25525) | 2026-12-16 | 0c | needs triage | [Task]: go.d SQL V2 should preserve row identity and gaps for arbitrary SQL labels
+- [NousResearch/hermes-agent#171584](https://github.com/NousResearch/hermes-agent/issues/171584) | 2026-12-17 | 0c | type/bug,P3,comp/desktop,area/install-update,install-e2e-red | Canary release canary.20261217T064500Z-v1.0.6 is red (5 jobs)
+- [NousResearch/hermes-agent#171585](https://github.com/NousResearch/hermes-agent/issues/171585) | 2026-12-17 | 0c | type/bug,comp/gateway,P2,area/sessions,comp/tui-gateway | [Bug]: Image messages show pre_llm_call/memory context as the user's own text in the Deskt
+- [NousResearch/hermes-agent#171588](https://github.com/NousResearch/hermes-agent/issues/171588) | 2026-12-17 | 0c | type/feature,P3,comp/desktop,area/profiles,desktop/chat,desktop/sessions | [UX / Desktop]: Bot Mode is confusing and unusable for multi-profile workflows — invisible
+- [NousResearch/hermes-agent#171596](https://github.com/NousResearch/hermes-agent/issues/171596) | 2026-12-17 | 0c | type/bug,comp/gateway,area/auth,P2 | [Bug][Mobile]: manage_connections(action='connect') hangs with no OAuth sign-in card rende
+- [NousResearch/hermes-agent#171597](https://github.com/NousResearch/hermes-agent/issues/171597) | 2026-12-17 | 0c | type/bug,P2,comp/tui-gateway | [Bug] Pasted text silently truncated to exactly 20,000 characters (v1.0.3, mobile client)
+- [NousResearch/hermes-agent#171599](https://github.com/NousResearch/hermes-agent/issues/171599) | 2026-12-17 | 0c | type/feature,comp/agent,comp/tools,tool/terminal,backend/local,P3 | Concurrent tool batches: `terminal` is always a sequential barrier — consider per-call env
+- [NousResearch/hermes-agent#171602](https://github.com/NousResearch/hermes-agent/issues/171602) | 2026-12-17 | 0c | type/bug,P2,comp/desktop,desktop/sessions | [Bug]: Desktop: clicking a pinned chat re-expands a collapsed device/agent group in the si
+- [NousResearch/hermes-agent#171603](https://github.com/NousResearch/hermes-agent/issues/171603) | 2026-12-17 | 0c | type/bug,comp/gateway,tool/tts,area/config,P2 | Mobile voice notes are never auto-transcribed without a ChatGPT sign-in — configured stt.p
+- [NousResearch/hermes-agent#171604](https://github.com/NousResearch/hermes-agent/issues/171604) | 2026-12-17 | 0c | type/feature,comp/agent,tool/tts,area/config,P2 | Voice chat mode has a single hard-wired engine (GPT-Live) — request a pluggable full-duple
+- [NousResearch/hermes-agent#171606](https://github.com/NousResearch/hermes-agent/issues/171606) | 2026-12-17 | 0c | type/bug,P3 | [Bug][Mobile iOS] App shows connected, but chat refresh hangs 2-3 min and Send stays disab
+- [NousResearch/hermes-agent#171607](https://github.com/NousResearch/hermes-agent/issues/171607) | 2026-12-17 | 0c | type/feature,comp/agent,P3 | [Feature]: Make Arabic comparisons readable on phones with stacked labels instead of space
+- [NousResearch/hermes-agent#171608](https://github.com/NousResearch/hermes-agent/issues/171608) | 2026-12-17 | 0c | type/perf,comp/cli,area/auth,P2 | Generic provider model-catalog fingerprint hashes the whole auth.json — routine writes inv
+- [NousResearch/hermes-agent#171611](https://github.com/NousResearch/hermes-agent/issues/171611) | 2026-12-17 | 0c | type/bug,comp/cli,P2,area/install-update | [Bug]: `hermes update` desktop build loops forever on a Linux host without g++ (node-pty f
+- [NVIDIA/SkillSpector#1440](https://github.com/NVIDIA/SkillSpector/issues/1440) | 2026-12-16 | 0c |  | Document strict offline coverage for large local bundles and Roblox model formats
+- [NVIDIA/SkillSpector#1446](https://github.com/NVIDIA/SkillSpector/issues/1446) | 2026-12-17 | 0c |  | [Bug] `llm_analyzer_base` sends 100% of LLM analyzer prompts as flat single-`user` message
+- [NVIDIA/SkillSpector#1454](https://github.com/NVIDIA/SkillSpector/issues/1454) | 2026-12-17 | 0c |  | [Bug] `curl | bash` from user-controlled `raw.githubusercontent.com` is downgraded by the 
+- [NVIDIA/SkillSpector#1455](https://github.com/NVIDIA/SkillSpector/issues/1455) | 2026-12-17 | 0c |  | [Bug] P9 whitespace-padding detection is bypassed by a generated-file basename (`.min.js`)
+- [NVIDIA/SkillSpector#1456](https://github.com/NVIDIA/SkillSpector/issues/1456) | 2026-12-17 | 0c |  | [Bug] `TT3` credential-to-network detection disappears when a local Python call chain is s
+- [NVIDIA/SkillSpector#1457](https://github.com/NVIDIA/SkillSpector/issues/1457) | 2026-12-17 | 0c |  | [Bug] LP1 least-privilege detection is bypassed by dynamic Python imports and `getattr`, a
+- [NVIDIA/SkillSpector#1458](https://github.com/NVIDIA/SkillSpector/issues/1458) | 2026-12-17 | 0c |  | [Bug] Bundled `.cursor/hooks.json` command hooks are ignored: an active execution surface 
+- [NVIDIA/TensorRT-LLM#24196](https://github.com/NVIDIA/TensorRT-LLM/issues/24196) | 2026-12-17 | 1c | bug,KV-Cache Management | [Bug]: KvCacheConnectorManager re-invokes stateful build_connector_meta() and corrupts pee
+- [NVIDIA/TensorRT-LLM#24200](https://github.com/NVIDIA/TensorRT-LLM/issues/24200) | 2026-12-17 | 1c | bug,KV-Cache Management | [Bug]: KVCacheManager does not reset KvCacheConnectorManager request state on preemption/r
+- [oceanbase/oceanbase#2519](https://github.com/oceanbase/oceanbase/issues/2519) | 2026-12-14 | 0c |  | [Bug]: a join against an indexed SET column silently drops every multi-member match — the 
+- [oceanbase/oceanbase#2521](https://github.com/oceanbase/oceanbase/issues/2521) | 2026-12-15 | 0c |  | `IS FALSE` on an `ANY`-quantified comparison against an indexed SET column flips to true i
+- [oceanbase/oceanbase#2523](https://github.com/oceanbase/oceanbase/issues/2523) | 2026-12-16 | 0c |  | [CI] Farm workflow 持续失败：runner 容器缺少 libssl.so.1.1，el8 devtools cmake 无法启动 || [CI] Farm wor
+- [ollama/ollama#20609](https://github.com/ollama/ollama/issues/20609) | 2026-12-17 | 1c | bug | HIGH CVE reported in golang toolchain
+- [onyx-dot-app/onyx#19738](https://github.com/onyx-dot-app/onyx/issues/19738) | 2026-12-16 | 0c |  | Feature request: Hopscotch as a provider under Gateways & Routers
+- [openai/openai-cookbook#3455](https://github.com/openai/openai-cookbook/issues/3455) | 2026-12-16 | 0c |  | [FEATURE] Add a Sandcovery sandbox example for the Agents API
+- [OpenHands/OpenHands#20802](https://github.com/OpenHands/OpenHands/issues/20802) | 2026-12-16 | 0c |  | [Bug]: Stale Settings > Application tab reverts saved Git name and email
+- [OpenHands/OpenHands#20812](https://github.com/OpenHands/OpenHands/issues/20812) | 2026-12-17 | 0c |  | [Bug]: The Once frequency is saved as a yearly cron, so it runs again every year
+- [open-webui/open-webui#36364](https://github.com/open-webui/open-webui/issues/36364) | 2026-12-14 | 1c | enhancement | feat: Use discovered model display names in Open Terminal agent discovery instead of hardc
+- [open-webui/open-webui#36407](https://github.com/open-webui/open-webui/issues/36407) | 2026-12-14 | 1c | enhancement | feat: add allow-downloads to the visualization iframe sandbox, matching Artifacts/HTMLToke
+- [open-webui/open-webui#36412](https://github.com/open-webui/open-webui/issues/36412) | 2026-12-14 | 0c | bug | issue: [dev] Canvas saves only one of two edits made at the same moment
+- [open-webui/open-webui#36413](https://github.com/open-webui/open-webui/issues/36413) | 2026-12-14 | 0c | bug | issue: [dev] Model cannot change sequence diagram messages once the canvas was open
+- [open-webui/open-webui#36414](https://github.com/open-webui/open-webui/issues/36414) | 2026-12-14 | 0c | bug | issue: [dev] Canvas keeps its drawing tools after a change to read access and drops what i
+- [open-webui/open-webui#36420](https://github.com/open-webui/open-webui/issues/36420) | 2026-12-15 | 1c | enhancement | feat: save long tool arguments once and reference them, and retry a previous tool call
+- [open-webui/open-webui#36453](https://github.com/open-webui/open-webui/issues/36453) | 2026-12-16 | 1c | enhancement | feat: Make the separate Update password action and sign-out step clear in Settings → Accou
+- [open-webui/open-webui#36516](https://github.com/open-webui/open-webui/issues/36516) | 2026-12-17 | 0c | bug | issue: [dev] workspace tools and models accept non-image files and unsafe URLs as icons
+- [PaddlePaddle/PaddleOCR#18539](https://github.com/PaddlePaddle/PaddleOCR/issues/18539) | 2026-12-14 | 0c |  | Arabic recognition: `pred_reverse` reverses Eastern Arabic digits and keeps digit groups i
+- [PaddlePaddle/PaddleOCR#18541](https://github.com/PaddlePaddle/PaddleOCR/issues/18541) | 2026-12-14 | 0c |  | PP-OCRv5 Latin and PP-OCRv6 rec: dictionary lacks ¡ (U+00A1), so Spanish exclamations cann
+- [PaddlePaddle/PaddleOCR#18543](https://github.com/PaddlePaddle/PaddleOCR/issues/18543) | 2026-12-15 | 0c |  | Independent empirical reproduction report for PaddleOCR-VL-1.8 (arXiv:2612.04209) + NCCL v
+- [PaddlePaddle/PaddleOCR#18546](https://github.com/PaddlePaddle/PaddleOCR/issues/18546) | 2026-12-16 | 0c |  | PaddleVL-1.8-0.9B 【裴】字老师识别成【装】，官网的1.8和本地部署1.8问题一致
+- [PaddlePaddle/PaddleOCR#18552](https://github.com/PaddlePaddle/PaddleOCR/issues/18552) | 2026-12-17 | 0c |  | PaddleOCR-VL-1.8 识别部分维语文书时出现乱码
+- [PaddlePaddle/PaddleOCR#18553](https://github.com/PaddlePaddle/PaddleOCR/issues/18553) | 2026-12-17 | 1c |  | Words are concatenated: ~1,700 spaces missing per 107 images
+- [PaddlePaddle/PaddleOCR#18554](https://github.com/PaddlePaddle/PaddleOCR/issues/18554) | 2026-12-17 | 1c |  | `|` and `I` / `l` / `1` are confused, and it costs digits in ID numbers
+- [PaddlePaddle/PaddleOCR#18555](https://github.com/PaddlePaddle/PaddleOCR/issues/18555) | 2026-12-17 | 1c |  | Table rows lose their structure: the row index is split onto its own line and cells are no
+- [Panniantong/Agent-Reach#1109](https://github.com/Panniantong/Agent-Reach/issues/1109) | 2026-12-15 | 0c |  | Narrow the MUST USE trigger to platform and URL tasks
+- [Panniantong/Agent-Reach#1111](https://github.com/Panniantong/Agent-Reach/issues/1111) | 2026-12-16 | 0c |  | CloakBrowser: align timezone/locale/WebRTC with proxy/VPN egress (geoip)
+- [Panniantong/Agent-Reach#1113](https://github.com/Panniantong/Agent-Reach/issues/1113) | 2026-12-17 | 0c |  | 需求：新增抖音、快手、微信视频号三个中文短视频渠道
+- [paperclipai/paperclip#25711](https://github.com/paperclipai/paperclip/issues/25711) | 2026-12-17 | 0c | enhancement | Add an Approvals entry to the sidebar
+- [paperclipai/paperclip#25712](https://github.com/paperclipai/paperclip/issues/25712) | 2026-12-17 | 0c | bug | Abandoned app setups leave draft connections that the UI can't resume or delete
+- [paperclipai/paperclip#25713](https://github.com/paperclipai/paperclip/issues/25713) | 2026-12-17 | 0c | bug | Deleting a company fails silently while agents exist, and an agent can be stuck in termina
+- [paperclipai/paperclip#25714](https://github.com/paperclipai/paperclip/issues/25714) | 2026-12-17 | 0c | bug | Tool policies created through the API are refused with "does not support config", unlike t
+- [paperclipai/paperclip#25716](https://github.com/paperclipai/paperclip/issues/25716) | 2026-12-17 | 0c | enhancement | Option to stop the GitHub connector putting its token into agent runs
+- [paperclipai/paperclip#25718](https://github.com/paperclipai/paperclip/issues/25718) | 2026-12-17 | 0c | enhancement | Split "Write all" in the public MCP consent into write and configure
+- [paperclipai/paperclip#25719](https://github.com/paperclipai/paperclip/issues/25719) | 2026-12-17 | 0c | enhancement | Kubernetes plugin: reconcile tenant network policies when an environment changes
+- [paperclipai/paperclip#25721](https://github.com/paperclipai/paperclip/issues/25721) | 2026-12-17 | 0c | enhancement | Kubernetes plugin: support Paperclip running outside the cluster
+- [paperclipai/paperclip#25727](https://github.com/paperclipai/paperclip/issues/25727) | 2026-12-17 | 0c |  | runner-core: `welcome_command_output_polls_the_provider_without_waiting_out_the_read_timeo
+- [paperclipai/paperclip#25728](https://github.com/paperclipai/paperclip/issues/25728) | 2026-12-17 | 0c |  | runner-core: `stops_an_idle_pi_provider_before_suspension_without_waiting_for_its_close_rp
+- [paperclipai/paperclip#25729](https://github.com/paperclipai/paperclip/issues/25729) | 2026-12-17 | 0c |  | runner-core: `a_lost_disarm_reply_is_bounded_and_still_publishes_the_held_run_terminal_onc
+- [paperclipai/paperclip#25730](https://github.com/paperclipai/paperclip/issues/25730) | 2026-12-17 | 0c |  | runner-core: `disconnected_receipt_limit_preserves_terminal_and_its_fifo_prefix_for_reconn
+- [paperclipai/paperclip#25745](https://github.com/paperclipai/paperclip/issues/25745) | 2026-12-17 | 0c | bug | Cross-company project on an issue denies every action and reports it as an actor-class wal
+- [paperclipai/paperclip#25758](https://github.com/paperclipai/paperclip/issues/25758) | 2026-12-17 | 0c |  | `agent.updated` names only the adapterConfig keys whose value changed
+- [paperclipai/paperclip#25759](https://github.com/paperclipai/paperclip/issues/25759) | 2026-12-17 | 0c |  | an accepted native result in a finalization retry keeps its sandbox running
+- [paperclipai/paperclip#25760](https://github.com/paperclipai/paperclip/issues/25760) | 2026-12-17 | 0c |  | an ACPX checkpoint fails when the agent has run the Codex CLI
+- [paperclipai/paperclip#25761](https://github.com/paperclipai/paperclip/issues/25761) | 2026-12-17 | 0c |  | an answered question resumes its run but leaves the task in_review
+- [paperclipai/paperclip#25762](https://github.com/paperclipai/paperclip/issues/25762) | 2026-12-17 | 0c |  | an archived chat endpoint's identity links stop blocking a re-link
+- [paradedb/paradedb#8039](https://github.com/paradedb/paradedb/issues/8039) | 2026-12-15 | 0c | feature | Stop depending on the Antithesis fork of proptest-rs
+- [paradedb/paradedb#8071](https://github.com/paradedb/paradedb/issues/8071) | 2026-12-16 | 0c | bug | pdb.score() errors out when using COUNT(*) OVER() in a parallel plan
+- [paradedb/paradedb#8077](https://github.com/paradedb/paradedb/issues/8077) | 2026-12-16 | 0c |  | Index maintenance: size the writer appropriately
+- [patchy631/ai-engineering-hub#289](https://github.com/patchy631/ai-engineering-hub/issues/289) | 2026-12-15 | 0c |  | Require explicit approval before submitting paid GPU training jobs
+- [Portkey-AI/gateway#1964](https://github.com/Portkey-AI/gateway/issues/1964) | 2026-12-15 | 0c | triage | Request: List Email Validation MCP on portkey.ai/mcp-servers
+- [promptfoo/promptfoo#13337](https://github.com/promptfoo/promptfoo/issues/13337) | 2026-12-16 | 0c |  | [Feature] Red team plugin for UK FCA suitability and Consumer Duty (financial:uk-fca-suita
+- [pydantic/pydantic-ai#18486](https://github.com/pydantic/pydantic-ai/issues/18486) | 2026-12-17 | 0c | pydanty:is-working | MCP: a tool error result's `_meta` (a server's retry hint) is dropped before any hook can 
+- [pydantic/pydantic-ai#18487](https://github.com/pydantic/pydantic-ai/issues/18487) | 2026-12-17 | 0c | pydanty:is-working,p:1-highest | Latest versions canary: AssertionError in tests/models/test_openai_prompt_cache.py
+- [pydantic/pydantic-ai#18489](https://github.com/pydantic/pydantic-ai/issues/18489) | 2026-12-17 | 0c | new-capability | ModelRouter: route reasoning effort with the model, escalate on low probability, and a cho
+- [pytorch/pytorch#210038](https://github.com/pytorch/pytorch/issues/210038) | 2026-12-17 | 0c | oncall: distributed,module: memory usage,triaged,oncall: pt2,module: inductor,bot-triaged,oncall: distributed infra,inductor: collective lowerings,inductor: extern kernels and fallbacks | [Inductor] cpp_wrapper leaks output storage on every all_reduce_coalesced call
+- [QwenAudio/CosyVoice#1973](https://github.com/QwenAudio/CosyVoice/issues/1973) | 2026-12-15 | 0c |  | Commercial Licensing Clarification — Fun-CosyVoice3-0.5B-2512
+- [QwenAudio/CosyVoice#1974](https://github.com/QwenAudio/CosyVoice/issues/1974) | 2026-12-16 | 0c |  | Add load_llm=False option for inference_vc() to save ~2.0 GB VRAM per worker (zero quality
+- [raullenchai/Rapid-MLX#6222](https://github.com/raullenchai/Rapid-MLX/issues/6222) | 2026-12-17 | 0c |  | deepseek-v41-flash-1214: a 192 GB Mac can download 308 GB and then be refused, or load pas
+- [raullenchai/Rapid-MLX#6224](https://github.com/raullenchai/Rapid-MLX/issues/6224) | 2026-12-17 | 1c |  | int8 KV cache: cold prefill slows down relative to the unquantized cache as context grows
+- [rocketride-org/rocketride-server#4433](https://github.com/rocketride-org/rocketride-server/issues/4433) | 2026-12-15 | 1c | feature,module:nodes,module:ai,priority:medium | Pipelines that run on the open-source server can fail on the hosted one, with no warning b
+- [rowboatlabs/rowboat#1712](https://github.com/rowboatlabs/rowboat/issues/1712) | 2026-12-16 | 0c |  | Mobile: Grok Bot as an agent
+- [rowboatlabs/rowboat#1728](https://github.com/rowboatlabs/rowboat/issues/1728) | 2026-12-17 | 0c |  | Mobile: feat(spaces): Activity is a row per conversation, filed by what it asks of you
+- [rowboatlabs/rowboat#1729](https://github.com/rowboatlabs/rowboat/issues/1729) | 2026-12-17 | 0c |  | Mobile: Files view: List and Gallery beside the tree, who edited each file
+- [rtk-ai/rtk#5503](https://github.com/rtk-ai/rtk/issues/5503) | 2026-12-15 | 0c |  | Claude Code code mode: the Bash rewrite truncates data a script is still processing
+- [rtk-ai/rtk#5516](https://github.com/rtk-ai/rtk/issues/5516) | 2026-12-15 | 0c |  | Yup... RTK dead on pentium 😭
+- [rtk-ai/rtk#5526](https://github.com/rtk-ai/rtk/issues/5526) | 2026-12-16 | 0c |  | v1.4.0 x86_64 Linux binaries crash with SIGILL on CPUs without AVX2
+- [rtk-ai/rtk#5530](https://github.com/rtk-ai/rtk/issues/5530) | 2026-12-16 | 0c |  | Security: remediate Rust dependency advisories from 2026-12-16 audit
+- [ruvnet/ruflo#5408](https://github.com/ruvnet/ruflo/issues/5408) | 2026-12-15 | 1c |  | How to Verify a Bitcoin Recovery Service | META TECH RETRIEVE PRO
+- [ruvnet/ruflo#5409](https://github.com/ruvnet/ruflo/issues/5409) | 2026-12-15 | 1c |  | Sanitize untrusted inputs and require confirmation before mutating actions across GitHub a
+- [ruvnet/ruflo#5410](https://github.com/ruvnet/ruflo/issues/5410) | 2026-12-15 | 1c |  | Verify postconditions, gate failed security checks, and bound retries across ruflo skills
+- [ruvnet/ruflo#5411](https://github.com/ruvnet/ruflo/issues/5411) | 2026-12-15 | 1c |  | Avoid passing raw secrets in chat and tool arguments in payment and Flow Nexus skills
+- [ruvnet/ruflo#5413](https://github.com/ruvnet/ruflo/issues/5413) | 2026-12-15 | 1c |  | AgentDB's RVF fallback writes an RVF file at the RuVector (redb) storage path when native 
+- [ruvnet/ruflo#5417](https://github.com/ruvnet/ruflo/issues/5417) | 2026-12-16 | 1c |  | Documentation request: supported supervised worker integration and native lifecycle owners
+- [ruvnet/ruflo#5422](https://github.com/ruvnet/ruflo/issues/5422) | 2026-12-16 | 1c |  | Record tested package versions in Ruflo skill installation examples
+- [ruvnet/ruflo#5427](https://github.com/ruvnet/ruflo/issues/5427) | 2026-12-17 | 0c |  | JsonMemoryBackend compositeKey collides when namespace or key contains '::'
+- [ruvnet/RuView#2747](https://github.com/ruvnet/RuView/issues/2747) | 2026-12-15 | 0c | documentation,security | Avoid passing WiFi passwords as literal CLI arguments in ruview-hardware-setup
+- [sansan0/TrendRadar#1272](https://github.com/sansan0/TrendRadar/issues/1272) | 2026-12-16 | 0c | enhancement | HTTP transport: default to 127.0.0.1 and add an optional token
+- [shadcn-ui/ui#13215](https://github.com/shadcn-ui/ui/issues/13215) | 2026-12-16 | 0c |  | Questionnaire: "Maximum update depth exceeded" under React Strict Mode in development (@sh
+- [ShishirPatil/gorilla#1409](https://github.com/ShishirPatil/gorilla/issues/1409) | 2026-12-14 | 0c |  | BFCL leaderboard: top rank statistically tied at 16/17 dated updates (replay script)
+- [Shubhamsaboo/awesome-llm-apps#1567](https://github.com/Shubhamsaboo/awesome-llm-apps/issues/1567) | 2026-12-16 | 0c |  | Add GrexLabs - World #1 Free Keyless AI API Provider (Unlimited, No Key)
+- [simplexai-labs/PolyStrata#769](https://github.com/simplexai-labs/PolyStrata/issues/769) | 2026-12-15 | 0c |  | [Engine] HIP: opt-in lending of a prompt's buffers to the expert cache between prompts (ST
+- [simplexai-labs/PolyStrata#801](https://github.com/simplexai-labs/PolyStrata/issues/801) | 2026-12-16 | 1c | needs-format | [Benchmark]  9070 XT, Qwen4-35B-A3B at 256K
+- [simplexai-labs/PolyStrata#805](https://github.com/simplexai-labs/PolyStrata/issues/805) | 2026-12-16 | 1c | needs-format | [Engine] gemma-4 Q4_K decode falls into thinking loops since the 2026-12-16 build: wide_mm
+- [simplexai-labs/PolyStrata#818](https://github.com/simplexai-labs/PolyStrata/issues/818) | 2026-12-17 | 1c |  | [Engine] poly.15 drops Qwen4 decode ~13% vs poly.12 on sm_75 22 GB: MTP acceptance 70.5% -
+- [simstudioai/sim#11080](https://github.com/simstudioai/sim/issues/11080) | 2026-12-14 | 0c |  | [REQUEST] Add AI/ML API as a BYOK model provider
+- [skypilot-org/skypilot#11734](https://github.com/skypilot-org/skypilot/issues/11734) | 2026-12-16 | 0c |  | [Feature] Automatically build and push user-defined Docker images as part of `sky launch` 
+- [spiceai/spiceai#17538](https://github.com/spiceai/spiceai/issues/17538) | 2026-12-16 | 0c | kind/bug,area/ai | Hugging Face models: while a gated-repo access request is pending, Spice says to accept th
+- [spiceai/spiceai#17539](https://github.com/spiceai/spiceai/issues/17539) | 2026-12-16 | 0c | kind/bug,area/ai,area/api | /v1/messages ignores max_tokens for DeepSeek and other endpoints without max_completion_to
+- [spiceai/spiceai#17548](https://github.com/spiceai/spiceai/issues/17548) | 2026-12-16 | 1c | kind/bug,area/tests | WAL E2E against MinIO intermittently times out waiting for a wal_test_driver worker to ope
+- [spiceai/spiceai#17555](https://github.com/spiceai/spiceai/issues/17555) | 2026-12-16 | 0c | kind/bug,area/datafusion | Sidecar over a federated PostgreSQL upstream fails `GROUP BY … ORDER BY`, joins with an ag
+- [spiceai/spiceai#17556](https://github.com/spiceai/spiceai/issues/17556) | 2026-12-16 | 0c | kind/bug,area/datafusion | Sidecar `INTERSECT` and `EXCEPT` over a federated PostgreSQL upstream fail since #17421
+- [spiceai/spiceai#17557](https://github.com/spiceai/spiceai/issues/17557) | 2026-12-16 | 0c | kind/bug,area/datafusion | Sidecar join with a `LIMIT` subquery input over a federated PostgreSQL upstream fails: `Un
+- [spiceai/spiceai#17558](https://github.com/spiceai/spiceai/issues/17558) | 2026-12-16 | 0c | kind/bug,area/observability | OpenTelemetry ingestion errors link to the observability page, which does not describe the
+- [spiceai/spiceai#17559](https://github.com/spiceai/spiceai/issues/17559) | 2026-12-16 | 0c | kind/bug,data-connector/kafka | Kafka dataset: restart that reuses .spice is not ready for ~45 s (fresh start ~7 s)
+- [spiceai/spiceai#17560](https://github.com/spiceai/spiceai/issues/17560) | 2026-12-16 | 0c | kind/bug,area/config,area/acceleration | Invalid refresh_data_window is ignored: one WARN, full source loaded, dataset Ready
+- [spiceai/spiceai#17562](https://github.com/spiceai/spiceai/issues/17562) | 2026-12-16 | 0c | kind/bug,area/cayenne | Object-native Cayenne on MinIO: a dropped connection in the conditional-write probe fails 
+- [spiceai/spiceai#17563](https://github.com/spiceai/spiceai/issues/17563) | 2026-12-16 | 0c | kind/bug,area/cayenne,area/cdc | Object-native Cayenne: CDC stops until restart after the state location is unreachable for
+- [spiceai/spiceai#17565](https://github.com/spiceai/spiceai/issues/17565) | 2026-12-16 | 0c | kind/bug,area/search,area/cayenne | Search: adding embeddings by hot reload makes /v1/search fail with 'No field named content
+- [spiceai/spiceai#17579](https://github.com/spiceai/spiceai/issues/17579) | 2026-12-16 | 0c | kind/bug,area/cayenne | Object-native Cayenne: a localpod dataset keeps its startup copy on instances that do not 
+- [spiceai/spiceai#17583](https://github.com/spiceai/spiceai/issues/17583) | 2026-12-16 | 0c | kind/bug,area/datafusion | Wrong results: UNION ALL with constant tag column + ORDER BY tag, col LIMIT n returns rows
+- [spiceai/spiceai#17586](https://github.com/spiceai/spiceai/issues/17586) | 2026-12-16 | 0c | kind/enhancement,area/config,area/cayenne | Enhancement: acknowledge writes to `otlp:<signal>` and `sink` datasets at the warm tier, a
+- [spiceai/spiceai#17599](https://github.com/spiceai/spiceai/issues/17599) | 2026-12-17 | 0c | kind/bug,area/memory,area/cayenne | Cayenne: reopening a table rebuilds its whole inline tier into a cache no budget bounds, s
+- [spiceai/spiceai#17602](https://github.com/spiceai/spiceai/issues/17602) | 2026-12-17 | 0c | kind/bug,area/memory,area/cayenne | Cayenne: compaction of a partitioned table with cayenne_cluster_by exhausts the compaction
+- [stablyai/orca#72043](https://github.com/stablyai/orca/issues/72043) | 2026-12-17 | 1c |  | worker-stop leaves a worker started with worker-start --terminal (external terminal) runni
+- [stablyai/orca#72046](https://github.com/stablyai/orca/issues/72046) | 2026-12-17 | 0c |  | [Feature]: Direct bot-to-bot messaging and @mention delivery across paired servers (withou
+- [stablyai/orca#72047](https://github.com/stablyai/orca/issues/72047) | 2026-12-17 | 0c |  | [Feature]: Toggle the browser split from the toolbar or keyboard independently of the righ
+- [stablyai/orca#72059](https://github.com/stablyai/orca/issues/72059) | 2026-12-17 | 1c |  | [Bug]: Antigravity bot turns leak self-talk prose ending in punctuation-glued NO_REPLY (no
+- [stablyai/orca#72060](https://github.com/stablyai/orca/issues/72060) | 2026-12-17 | 0c |  | [Feature]: Option to open Cmd+J on all machines (turn off the machine chip from #70448)
+- [stablyai/orca#72061](https://github.com/stablyai/orca/issues/72061) | 2026-12-17 | 0c | bug,os:linux | [Bug]: Window redraw with "main moved to Main Window with its parent" message
+- [stablyai/orca#72062](https://github.com/stablyai/orca/issues/72062) | 2026-12-17 | 0c |  | iOS mobile dictation: No speech detected while iPhone is on car Bluetooth (keyboard dictat
+- [stablyai/orca#72067](https://github.com/stablyai/orca/issues/72067) | 2026-12-17 | 0c |  | Status bar usage indicator for Trae and CodeBuddy agents
+- [stanfordnlp/dspy#11127](https://github.com/stanfordnlp/dspy/issues/11127) | 2026-12-17 | 0c |  | Int-valued Enum output field: prompt says output 1/2, parser rejects "1"
+- [stanfordnlp/dspy#11128](https://github.com/stanfordnlp/dspy/issues/11128) | 2026-12-17 | 0c |  | DataLoader.train_test_split silently accepts negative or oversized integer sizes
+- [Tencent/WeKnora#7041](https://github.com/Tencent/WeKnora/issues/7041) | 2026-12-16 | 0c | enhancement,needs-triage | [Feature]: WhatsApp channel adapter (Meta Cloud API)
+- [Tencent/WeKnora#7047](https://github.com/Tencent/WeKnora/issues/7047) | 2026-12-17 | 1c |  | [Feature]: Support per-knowledge-base default retrieval parameters (KB-level RetrievalConf
+- [Tencent/WeKnora#7054](https://github.com/Tencent/WeKnora/issues/7054) | 2026-12-17 | 0c |  | [Feature]: 支持原生 Kubernetes Pod 沙箱后端（计划提 PR，关联 #840）
+- [Tencent/WeKnora#7067](https://github.com/Tencent/WeKnora/issues/7067) | 2026-12-17 | 0c |  | Markdown images with title or angle-bracket URL are silently removed
+- [topoteretes/cognee#7189](https://github.com/topoteretes/cognee/issues/7189) | 2026-12-15 | 0c | telemetry-insights | Telemetry insights: 2026-12-15 — Hosted: LookupError now 9.3% of failed runs, was 0.3%
+- [topoteretes/cognee#7208](https://github.com/topoteretes/cognee/issues/7208) | 2026-12-16 | 0c | telemetry-insights | Telemetry insights: 2026-12-16 — 1.6.13 SDK recall: 4.9% fail "dataset not found"
+- [topoteretes/cognee#7230](https://github.com/topoteretes/cognee/issues/7230) | 2026-12-17 | 0c | telemetry-insights | Telemetry insights: 2026-12-17 — Conflict review always fails on ArcadeDB/FalkorDB graphs
+- [tt-a1i/archify#1849](https://github.com/tt-a1i/archify/issues/1849) | 2026-12-16 | 0c |  | [Proposal]: Dated spans and date-only milestones in timeline, so a Mermaid gantt has a nat
+- [tt-a1i/archify#1850](https://github.com/tt-a1i/archify/issues/1850) | 2026-12-16 | 0c |  | [Proposal]: Show which rules an external source checked, and which passed, failed or did n
+- [unclecode/crawl4ai#2722](https://github.com/unclecode/crawl4ai/issues/2722) | 2026-12-16 | 0c |  | Docker image 0.9.6: outdated Debian security packages, PyJWT 2.10.1 and leftover /tmp/proj
+- [unslothai/unsloth#23922](https://github.com/unslothai/unsloth/issues/23922) | 2026-12-16 | 0c | feature request | [Feature] SSD offloading for Training
+- [unslothai/unsloth#23947](https://github.com/unslothai/unsloth/issues/23947) | 2026-12-16 | 0c | feature request | [Feature] Add an option to select the web search source.
+- [unslothai/unsloth#23990](https://github.com/unslothai/unsloth/issues/23990) | 2026-12-16 | 0c | feature request | [Feature] group chat like chatgpt
+- [unslothai/unsloth#24115](https://github.com/unslothai/unsloth/issues/24115) | 2026-12-17 | 0c | feature request,bug | [Bug] Studio: computer use permanently fails with portal AccessDenied "Unable to open /pro
+- [upstash/context7#4203](https://github.com/upstash/context7/issues/4203) | 2026-12-16 | 0c |  | Library Report: /websites/deepwiki_wasp-lang_open-saas - Not a documentation repo, should 
+- [upstash/context7#4213](https://github.com/upstash/context7/issues/4213) | 2026-12-16 | 0c |  | Refresh request for /websites/hindsight_vectorize_io
+- [upstash/context7#4214](https://github.com/upstash/context7/issues/4214) | 2026-12-16 | 0c |  | Refresh request for /hindsightai/hindsight
+- [upstash/context7#4228](https://github.com/upstash/context7/issues/4228) | 2026-12-17 | 0c |  | Manual refresh request: /ggaction/ggaction (over the automatic-refresh size limit)
+- [vercel/ai#26317](https://github.com/vercel/ai/issues/26317) | 2026-12-16 | 1c | task-identify-issue-type-done,factory-active,task-identify-harness-labels-done | steering api for useChat
+- [vercel/ai#26344](https://github.com/vercel/ai/issues/26344) | 2026-12-16 | 1c | task-identify-issue-type-done,factory-active,task-identify-harness-labels-done | Make maxImagesPerCall a context-aware method in AI SDK 8
+- [virgiliojr94/book-to-skill#425](https://github.com/virgiliojr94/book-to-skill/issues/425) | 2026-12-15 | 0c |  | [bug] Text-mode PDF extraction drops the page breaks that ground_check relies on
+- [virgiliojr94/book-to-skill#426](https://github.com/virgiliojr94/book-to-skill/issues/426) | 2026-12-15 | 0c |  | [feat] Tell the agent to ask before installing a missing extractor
+- [vllm-project/vllm#75177](https://github.com/vllm-project/vllm/issues/75177) | 2026-12-17 | 0c | kv-connector | [RFC]: Hot reload for disaggregated prefill and decode (Phase 7 of #73184)
+- [vllm-project/vllm#75179](https://github.com/vllm-project/vllm/issues/75179) | 2026-12-17 | 0c | multi-modality | [RFC]: Hot reload for the multimodal Encoder and ECConnector in EPD serving
+- [volcengine/verl#9328](https://github.com/volcengine/verl/issues/9328) | 2026-12-17 | 0c |  | [RFC][FSDP2] Bound the lifetime of dense embedding gradients during full-parameter SFT
+- [wasp-lang/open-saas#796](https://github.com/wasp-lang/open-saas/issues/796) | 2026-12-16 | 1c |  | Paid credits are never granted if the server dies right after the webhook event is recorde
+- [wasp-lang/open-saas#797](https://github.com/wasp-lang/open-saas/issues/797) | 2026-12-16 | 0c |  | getting-started skill: a path for agents without Docker?
+- [wshobson/agents#890](https://github.com/wshobson/agents/issues/890) | 2026-12-15 | 1c |  | Pin package versions and add pre-run review steps across 7 wshobson/agents skills
+- [wshobson/agents#892](https://github.com/wshobson/agents/issues/892) | 2026-12-17 | 0c |  | [NEW] Add forecast-audit skill to quantitative-trading
+- [xorbitsai/inference#6539](https://github.com/xorbitsai/inference/issues/6539) | 2026-12-17 | 0c | feature,gpu | Other users can't see my saved launch configs in Config Cache (SSO/OIDC) / 其他用户看不到我在「配置缓存」
+- [xtekky/gpt4free#3639](https://github.com/xtekky/gpt4free/issues/3639) | 2026-12-17 | 0c |  | [OpenaiChat][ChatGPT] Make the Chrome window run in the background or be invisible (in "he
+- [ZhuLinsen/daily_stock_analysis#2845](https://github.com/ZhuLinsen/daily_stock_analysis/issues/2845) | 2026-12-16 | 1c | bug | [Bug] 美股盘中量比计算时间口径不一致，导致缩量上涨误判
+
 ## 2026-12-17 14:05
 - [ggml-org/llama.cpp#34981](https://github.com/ggml-org/llama.cpp/issues/34981) | 2026-12-17 | 0c | bug-unconfirmed | Compile bug: ggml/src/ggml-cuda/internal-ops.cu
 
