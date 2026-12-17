@@ -21,8 +21,8 @@ jobs:
       - run: |
           cp NEW_ISSUES.md /tmp/old.md
           bash watch_issues.sh
-          # new hits are prepended; '@' is stripped so issue titles cannot ping anyone
-          head -n $(( $(wc -l < NEW_ISSUES.md) - $(wc -l < /tmp/old.md) )) NEW_ISSUES.md | sed 's/@/(at)/g' | head -c 60000 > /tmp/new.md
+          # new hits are prepended; no @pings, and redirect links leave no "mentioned this" on upstream issues
+          head -n $(( $(wc -l < NEW_ISSUES.md) - $(wc -l < /tmp/old.md) )) NEW_ISSUES.md | sed 's/@/(at)/g; s#https://github.com/#https://redirect.github.com/#g' | head -c 60000 > /tmp/new.md
           gh api rate_limit -q '"API calls left: \(.resources.core.remaining)"'
       - name: Post new hits
         run: |
