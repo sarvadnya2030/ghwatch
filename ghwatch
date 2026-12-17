@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# ghwatch [list [filter]] | run | add owner/repo | check owner/repo#N      (read-only on GitHub)
+# ghwatch [list [filter]] | run | pick [count] | add owner/repo | check owner/repo#N      (read-only on GitHub)
 set -u
 DIR="$(dirname "$(readlink -f "$0")")"
 export GH_TOKEN="${GH_TOKEN:-$(gh auth token -u sarvadnya2030 2>/dev/null)}"
 NOISE='\| *(Tracking|rfc|\[RFC|\[Feature|\[FEATURE|\[ci\]|Roadmap)|Failed \(|needs information|handled internally'
-CLAIM='i have a (fix|patch)|i can (open|submit|send|work|take)|i.?d (like|be happy|love) to|i.?ll (work|open|submit|take|send)|working on|take this|pick (this|it) up|my (pr|fix|patch)|assigned to me|open a (pr|pull request)'
+CLAIM='i have a (fix|patch)|i can (open|submit|send|work|take)|i.?d (like|be happy|love) to|i would (like|love) to|happy to (send|open|submit|raise)|i.?ll (work|open|submit|take|send)|working on|take this|pick (this|it) up|my (pr|fix|patch)|assigned to me|open a (pr|pull request)'
 
 case "${1:-list}" in
   run)  exec bash "$DIR/watch_issues.sh" ;;
@@ -31,5 +31,15 @@ case "${1:-list}" in
       echo "RULES in $f:"; grep -iE 'ai[- ](assist|generat)|agent|claim|assign|before (opening|submitting)|triage|welcome|auto.?close' <<<"$t" | head -8 | cut -c1-200
     done
     [ $bad = 0 ] && echo "VERDICT: looks free (read the rules above)" || echo "VERDICT: check the flags above before touching it" ;;
+  pick) # newest bugs that pass `check`, max 2 per repo, gated repos skipped
+    declare -A per; got=0
+    while read -r ref rest; do
+      r=${ref%#*}; [ "${per[$r]:-0}" -ge 2 ] && continue
+      grep -q "^$r"$'\t' "$DIR/gated.txt" && continue
+      out=$("$0" check "$ref" 2>/dev/null); sleep 2   # search API: 30/min
+      grep -q '^VERDICT: looks free' <<<"$out" || continue
+      per[$r]=$(( ${per[$r]:-0} + 1 )); echo "$ref  $rest"
+      got=$((got+1)); [ $got -ge "${2:-15}" ] && break
+    done < <(N=150 "$0" list | grep -iE 'bug' | sed -E 's/^(★ )?[0-9-]+ +//') ;;
   *) sed -n 2p "$0"; exit 1 ;;
 esac

@@ -1,0 +1,7 @@
+# repos where we cannot just open a PR right now (owner/name<TAB>why)
+huggingface/peft	needs maintainer /peft-triage approved first
+huggingface/transformers	only triaged or contributions-welcome issues
+axolotl-ai-cloud/axolotl	no agent-scanned fixes
+vllm-project/guidellm	no external contributions on picks
+ggml-org/llama.cpp	1 open PR limit, ours is #34882
+agno-agi/agno	only issues a maintainer labelled ready

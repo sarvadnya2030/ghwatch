@@ -9,7 +9,7 @@ export GH_TOKEN="${GH_TOKEN:-$(gh auth token -u sarvadnya2030 2>/dev/null)}"
 export SKIP_HW; SKIP_HW=$(<"$DIR/skip.regex")   # hardware/OS we do not have (ours: Linux, CPU, A5000 16GB, 2070 8GB)
 export SEEN="$DIR/seen.txt"; OUT="$DIR/NEW_ISSUES.md"; touch "$SEEN"
 export SINCE=$(date -u -d '3 days ago' +%FT%TZ)
-export FIX_OFFER='(?i)(i have a (fix|patch)|i can (open|submit|send|work|take)|i.?d (like|be happy|love) to|i.?ll (work|open|submit|take|send)|working on|take this|pick (this|it) up|fix (is )?(ready|public)|my (pr|fix|patch)|not ready for contributions|assigned to me|open a (pr|pull request)|could (open|submit|send)|looks reasonable)'
+export FIX_OFFER='(?i)(i have a (fix|patch)|i can (open|submit|send|work|take)|i.?d (like|be happy|love) to|i would (like|love) to|happy to (send|open|submit|raise)|i.?ll (work|open|submit|take|send)|working on|take this|pick (this|it) up|fix (is )?(ready|public)|my (pr|fix|patch)|not ready for contributions|assigned to me|open a (pr|pull request)|could (open|submit|send)|looks reasonable)'
 export LABELED='(?i)^(good[ -]first[ -]issue|help[ -]wanted|good first issue|contributions? welcome|up for grabs|beginner.*|first[ -]timers?[ -]only)$'
 export TMP; TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 
