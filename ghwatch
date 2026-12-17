@@ -10,7 +10,7 @@ case "${1:-list}" in
   run)  exec bash "$DIR/watch_issues.sh" ;;
   add)  gh api "repos/$2" -q .full_name >>"$DIR/repos.txt" && tail -1 "$DIR/repos.txt" ;;
   list) # starred first, then bugs, newest first
-    grep '^- ' "$DIR/NEW_ISSUES.md" | grep -viE "$NOISE" | grep -iF -- "${2:-}" |
+    grep '^- ' "$DIR/NEW_ISSUES.md" | grep -viE "$NOISE" | grep -viP "$(<"$DIR/skip.regex")" | grep -iF -- "${2:-}" |
       awk -F' \\| ' '{s=($0~/★/)?2:(tolower($0)~/bug/)?1:0; print s"\t"$2"\t"$0}' |
       sort -t$'\t' -k1,1nr -k2,2r | cut -f3 | head -"${N:-20}" |
       sed -E 's/^- (★ )?\[([^]]+)\]\([^)]*\) \| ([0-9-]+) \| [0-9]+c \| [^|]*\| /\1\3  \2  /' ;;

@@ -1,0 +1,1 @@
+\b(npu|ascend|rocm|amd|metal|mlx|apple|macos|windows|sycl|tpu|gaudi|hpu|jetson|arm64|multi-?node|h100|h200|b200|gb200|gb300|blackwell|nvfp4|fp4)\b

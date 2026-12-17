@@ -1,9 +1,11 @@
 #!/usr/bin/env bash
 # Lists new, plausibly free issues across the curated + auto-discovered AI repos. Read-only: never comments or assigns.
-# Curated repos (repos.txt): any new issue. Auto repos (repos_auto.txt): only good-first-issue / help-wanted labels.
+# Any new issue from repos.txt and repos_auto.txt that we can plausibly do on our hardware (skip.regex).
 # New hits go to NEW_ISSUES.md (newest first, labeled issues starred) and a desktop notification. Each is reported once.
 set -u
 export DIR="$(cd "$(dirname "$0")" && pwd)"
+export GH_TOKEN="${GH_TOKEN:-$(gh auth token -u sarvadnya2030 2>/dev/null)}"
+export SKIP_HW; SKIP_HW=$(<"$DIR/skip.regex")   # hardware/OS we do not have (ours: Linux, CPU, A5000 16GB, 2070 8GB)
 export SEEN="$DIR/seen.txt"; OUT="$DIR/NEW_ISSUES.md"; touch "$SEEN"
 export SINCE=$(date -u -d '3 days ago' +%FT%TZ)
 export FIX_OFFER='(?i)(i have a (fix|patch)|i can (open|submit|send|work|take)|i.?d (like|be happy|love) to|i.?ll (work|open|submit|take|send)|working on|take this|pick (this|it) up|fix (is )?(ready|public)|my (pr|fix|patch)|not ready for contributions|assigned to me|open a (pr|pull request)|could (open|submit|send)|looks reasonable)'
@@ -11,15 +13,15 @@ export LABELED='(?i)^(good[ -]first[ -]issue|help[ -]wanted|good first issue|con
 export TMP; TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 
 check_repo() {  # $1 = owner/name, $2 = curated|auto
-  local r=$1 mode=$2 key out
+  local r=$1 key out
   out=$(gh api "repos/$r/issues?state=open&assignee=none&sort=created&direction=desc&per_page=30" </dev/null 2>/dev/null) || return 0
-  jq -c --arg r "$r" --arg since "$SINCE" --arg rx "$FIX_OFFER" --arg lab "$LABELED" --arg mode "$mode" '
+  jq -c --arg r "$r" --arg since "$SINCE" --arg rx "$FIX_OFFER" --arg lab "$LABELED" --arg hw "$SKIP_HW" '
     .[] | select(.pull_request|not) | select(.created_at >= $since) | select(.comments < 2)
     | select(.title|test("Dependency Dashboard")|not)
     | select(([.labels[].name]|map(test("(?i)^(question|duplicate|invalid|wontfix|blocked)$"))|any)|not)
     | select((.body // "")|test($rx)|not)
     | ([.labels[].name]|map(test($lab))|any) as $star
-    | select($star or $mode == "curated")
+    | select(([.title]+[.labels[].name]|join(" "))|test($hw;"i")|not)
     | {r:$r,n:.number,t:.title,c:.comments,s:$star,d:.created_at[:10],l:([.labels[].name]|join(","))}' <<<"$out" |
   while read -r row; do
     local n; n=$(jq -r .n <<<"$row"); key="$r#$n"
